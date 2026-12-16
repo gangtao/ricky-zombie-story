@@ -1,5 +1,5 @@
 import fs from 'fs'; import path from 'path';
-// Usage (GRAY=1 for a black-and-white version): LEMO=/path/to/lemo-opuscar IMG=/path/to/stills node build.mjs out.pdf
+// Usage (black-and-white: python3 gray_prep.py stills stills_gray, then GRAY=1 IMG=stills_gray): LEMO=/path/to/lemo-opuscar IMG=/path/to/stills node build.mjs out.pdf
 // Stills are rendered with films/ricky/index.html?nohud=1 at the times listed below.
 const LEMO = process.env.LEMO || '/tmp/lemo/repo';
 const { chromium } = await import(LEMO + '/node_modules/playwright-core/index.mjs');
@@ -16,7 +16,15 @@ const panel = (v, i) => {
   return `<div class="panel">${ch ? `<div class="chap">CHAPTER ${c} · ${ch[2]}</div>` : ''}<div class="pic" style="background-image:url(${img(times[i])})">${fx[v.id] ? `<div class="fx">${fx[v.id]}</div>` : ''}<div class="num">${i + 1}</div></div><div class="cap">${v.text}</div></div>`;
 };
 const pages = []; for (let i = 0; i < VO.length; i += 6) pages.push(VO.slice(i, i + 6).map((v, k) => panel(v, i + k)).join(''));
-const html = `<!doctype html><html><head><meta charset="utf-8"><style>${fcss}${process.env.GRAY ? "html{filter:grayscale(1)}" : ""}
+
+const GRAY_CSS = `
+.page,.cover{background:#fff}.head{color:#111}.cap{background:#fff}
+.chap{background:#fff;color:#111;border:2px solid #111}
+.num{background:#111;color:#fff}
+.fx{color:#fff;-webkit-text-stroke:2.5px #111;text-shadow:3px 3px 0 #111}
+.cover .by{color:#111}.cover .big,.cover .big2{box-shadow:6px 6px 0 #111}
+.end{color:#fff;-webkit-text-stroke:3px #111;text-shadow:5px 5px 0 #111}`;
+const html = `<!doctype html><html><head><meta charset="utf-8"><style>${fcss}
 @page{size:Letter;margin:0} *{box-sizing:border-box} body{margin:0;font-family:Fredoka,sans-serif;background:#fff}
 .page{width:8.5in;height:11in;padding:.4in .4in .35in;page-break-after:always;display:flex;flex-direction:column;background:#fffaf0}
 .head{display:flex;justify-content:space-between;align-items:center;height:.42in;font-weight:700;font-size:15pt;color:#c91a09;border-bottom:3px solid #111;margin-bottom:.12in}
@@ -35,7 +43,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><style>${fcss}${p
 .cover .big2{width:5.9in;aspect-ratio:16/9;border:6px solid #111;border-radius:10px;background-size:cover;background-position:center;box-shadow:8px 8px 0 #111;margin-top:.3in}
 .cover .star{font-size:15pt;font-weight:600;margin-top:.25in}
 .end{grid-column:1/3;display:flex;align-items:center;justify-content:center;font-size:54pt;font-weight:700;color:#c91a09;-webkit-text-stroke:2px #111;letter-spacing:4px}
-</style></head><body>
+${process.env.GRAY ? GRAY_CSS : ''}</style></head><body>
 <div class="page cover"><h1>${TITLE}</h1><div class="by">A story by Ricky, age 8</div>
 <div class="big" style="background-image:url(${img(8)})"></div><div class="big2" style="background-image:url(${img(3.5)})"></div>
 <div class="star">Starring Mr. Momo and his legendary sword</div></div>
