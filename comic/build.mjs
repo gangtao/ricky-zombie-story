@@ -1,5 +1,5 @@
 import fs from 'fs'; import path from 'path';
-// Usage: LEMO=/path/to/lemo-opuscar IMG=/path/to/stills node build.mjs out.pdf
+// Usage (GRAY=1 for a black-and-white version): LEMO=/path/to/lemo-opuscar IMG=/path/to/stills node build.mjs out.pdf
 // Stills are rendered with films/ricky/index.html?nohud=1 at the times listed below.
 const LEMO = process.env.LEMO || '/tmp/lemo/repo';
 const { chromium } = await import(LEMO + '/node_modules/playwright-core/index.mjs');
@@ -16,7 +16,7 @@ const panel = (v, i) => {
   return `<div class="panel">${ch ? `<div class="chap">CHAPTER ${c} · ${ch[2]}</div>` : ''}<div class="pic" style="background-image:url(${img(times[i])})">${fx[v.id] ? `<div class="fx">${fx[v.id]}</div>` : ''}<div class="num">${i + 1}</div></div><div class="cap">${v.text}</div></div>`;
 };
 const pages = []; for (let i = 0; i < VO.length; i += 6) pages.push(VO.slice(i, i + 6).map((v, k) => panel(v, i + k)).join(''));
-const html = `<!doctype html><html><head><meta charset="utf-8"><style>${fcss}
+const html = `<!doctype html><html><head><meta charset="utf-8"><style>${fcss}${process.env.GRAY ? "html{filter:grayscale(1)}" : ""}
 @page{size:Letter;margin:0} *{box-sizing:border-box} body{margin:0;font-family:Fredoka,sans-serif;background:#fff}
 .page{width:8.5in;height:11in;padding:.4in .4in .35in;page-break-after:always;display:flex;flex-direction:column;background:#fffaf0}
 .head{display:flex;justify-content:space-between;align-items:center;height:.42in;font-weight:700;font-size:15pt;color:#c91a09;border-bottom:3px solid #111;margin-bottom:.12in}
