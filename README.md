@@ -4,6 +4,8 @@ Stories told by Ricky (家宝), age 8, together with Gemini, made into brick-toy
 
 家宝（8 岁）和 Gemini 一起讲的故事，做成了积木玩具风格的动画。
 
+Watch all the films: **https://gangtao.github.io/ricky-zombie-story/**
+
 ## What's in the repo / 目录
 
 ```
@@ -17,6 +19,7 @@ season2/                  Battle for the Bed Base（床上基地保卫战）
 season3/                  The Three Owners and the Hacker Patrol（三位服主和黑客巡逻队）
   story.md                the story: six chapters, English + 中文
   film/                   animation source, 2:01 (same bed base)
+index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
 

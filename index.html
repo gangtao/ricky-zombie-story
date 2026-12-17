@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ricky's Zombie Stories</title>
+<meta name="description" content="Brick-toy films of stories told by Ricky, age 8.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='22' width='56' height='34' rx='5' fill='%23e4231b'/%3E%3Crect x='12' y='10' width='16' height='14' rx='3' fill='%23e4231b'/%3E%3Crect x='36' y='10' width='16' height='14' rx='3' fill='%23e4231b'/%3E%3C/svg%3E">
+<style>
+@font-face { font-family: 'Fredoka'; src: url(site/fredoka-latin.woff2) format('woff2'); font-weight: 300 700; font-display: swap; }
+:root { --bg: #1d2129; --card: #272c36; --ink: #f4f1ea; --dim: #b7bcc6; --red: #e4231b; --yellow: #f2cd37; --blue: #0a63d6; --green: #4f9e3a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.55 'Fredoka', ui-rounded, system-ui, sans-serif;
+  background-image: radial-gradient(circle at 12px 12px, rgba(255,255,255,.035) 6px, transparent 7px); background-size: 24px 24px; }
+header { text-align: center; padding: 56px 20px 28px; }
+.studs { display: inline-flex; gap: 10px; margin-bottom: 14px; }
+.studs i { width: 30px; height: 16px; border-radius: 5px; display: block; box-shadow: inset 0 -4px rgba(0,0,0,.2); }
+h1 { margin: 0; font-weight: 700; font-size: clamp(34px, 6vw, 60px); line-height: 1.1; }
+h1 small { display: block; font-size: .42em; font-weight: 500; color: var(--yellow); margin-top: 10px; letter-spacing: .04em; }
+.lead { max-width: 640px; margin: 18px auto 0; color: var(--dim); }
+main { max-width: 1040px; margin: 0 auto; padding: 8px 20px 40px; display: grid; gap: 34px; }
+.film { background: var(--card); border-radius: 22px; overflow: hidden; box-shadow: 0 10px 0 rgba(0,0,0,.25); }
+.player { position: relative; aspect-ratio: 16 / 9; background: #000; }
+.player img, .player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+.player button.play { position: absolute; inset: 0; width: 100%; border: 0; background: linear-gradient(transparent 55%, rgba(0,0,0,.55)); cursor: pointer; padding: 0; }
+.player button.play span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 92px; height: 92px; border-radius: 50%; background: var(--red); box-shadow: 0 6px 0 #8f150f; transition: transform .15s; }
+.player button.play span::after { content: ''; position: absolute; left: 36px; top: 27px; border-left: 30px solid #fff; border-top: 19px solid transparent; border-bottom: 19px solid transparent; }
+.player button.play:hover span { transform: translate(-50%, -50%) scale(1.08); }
+.player .len { position: absolute; right: 14px; bottom: 12px; background: rgba(0,0,0,.65); padding: 2px 10px; border-radius: 8px; font-size: 15px; pointer-events: none; }
+.info { padding: 22px 26px 26px; }
+.season { display: inline-block; font-weight: 700; font-size: 14px; letter-spacing: .08em; color: #fff; padding: 3px 12px; border-radius: 8px; }
+h2 { margin: 10px 0 2px; font-size: clamp(24px, 3.4vw, 32px); font-weight: 700; line-height: 1.2; }
+.zh { color: var(--yellow); font-size: 17px; }
+.info p { margin: 10px 0 0; color: var(--dim); }
+.chapters { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
+.chapters button { font: inherit; font-size: 15px; color: var(--ink); background: #343a46; border: 0; border-radius: 10px; padding: 6px 12px; cursor: pointer; }
+.chapters button:hover { background: #414858; }
+.chapters b { color: var(--yellow); font-weight: 600; margin-right: 6px; }
+.links { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; }
+.links a { color: var(--ink); text-decoration: none; border: 2px solid #4a5160; border-radius: 10px; padding: 6px 14px; font-size: 15px; }
+.links a:hover { border-color: var(--yellow); }
+footer { max-width: 760px; margin: 0 auto; padding: 10px 20px 60px; text-align: center; color: #8a909b; font-size: 14px; }
+footer a { color: #b7bcc6; }
+</style>
+</head>
+<body>
+<header>
+  <div class="studs"><i style="background:var(--red)"></i><i style="background:var(--yellow)"></i><i style="background:var(--blue)"></i><i style="background:var(--green)"></i></div>
+  <h1>Ricky's Zombie Stories<small>BRICK-TOY FILMS · 家宝的僵尸故事</small></h1>
+  <p class="lead">Stories told by Ricky, age 8, together with Mr. Momo, his stuffed cow. Every character is a little brick-built toy in a blocky world.</p>
+</header>
+<main id="films"></main>
+<footer>
+  Stories by Ricky, age 8. Brick toy style after <a href="https://github.com/lemomo-ai/lemo-opuscar">lemo-opuscar</a> (MIT). Voice: Kokoro TTS. Original music and sound effects.<br>
+  The characters are generic brick-built toys. This home story is not affiliated with Marvel, Minecraft or LEGO.<br>
+  <a href="https://github.com/gangtao/ricky-zombie-story">Source on GitHub</a>
+</footer>
+<script>
+const REPO = 'https://github.com/gangtao/ricky-zombie-story/blob/claude/project-thread-3uk7lk/';
+const FILMS = [
+  { n: 1, color: '#e4231b', id: 'LwiBWj5mQBE', poster: 'site/s1.jpg', len: '2:30', title: 'The Secret Zombie Operation', zh: '蜘蛛侠的秘密僵尸行动',
+    about: "Spider-Man sneaks around making zombies: a zombie horse, a zombie cow, even a flying submarine. Steve, Ricky, Mr. Momo and the Owner of the game set out to stop him.",
+    ch: [[7, 'The Secret Zombie Operation'], [25, 'The Zombie Horse & the Orange'], [45, 'The One-Wheeled Motorcycle'], [64, 'The Zombie Cow & the Flying Submarine'], [88, 'The Ghost Town & the Ravagers'], [123, 'The Final Victory']],
+    links: [['The story', 'season1/story.md'], ['Comic book (PDF)', 'season1/comic/secret-zombie-operation-comic.pdf'], ['Comic, print-friendly gray', 'season1/comic/secret-zombie-operation-comic-gray.pdf']] },
+  { n: 2, color: '#0a63d6', id: 'TVYYDGiaY4g', poster: 'site/s2.jpg', len: '1:50', title: 'Battle for the Bed Base', zh: '床上基地保卫战',
+    about: "Spider-Man's zombie crew attacks the base that Steve and Ricky built on the bed. A giant raptor bursts in, a villain in a spiky helmet goes after their pet cow, and the Owner bans the crew forever.",
+    ch: [[8, 'The Attack on the Base'], [31, 'The Giant Raptor & the Pet Cow Rescue'], [64, 'The Final Strike & the Permanent Ban'], [89, 'Epilogue: Rounding Up the Defeated']],
+    links: [['The story', 'season2/story.md']] },
+  { n: 3, color: '#4f9e3a', id: 'uXD6U1fht9s', poster: 'site/s3.jpg', len: '2:01', title: 'The Three Owners and the Hacker Patrol', zh: '三位服主和黑客巡逻队',
+    about: "A big contest decides who becomes an admin on the server. Ricky builds a giant tower and becomes the third owner, and then the three owners go hunting for hackers.",
+    ch: [[8, 'The Admin Challenge'], [37, 'The Final Challenge'], [57, 'The Three Owners'], [66, 'The Hacker Patrol'], [77, "Spider-Man's Investigation"], [98, 'A Safe Server']],
+    links: [['The story', 'season3/story.md']] },
+];
+const mmss = s => Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const root = document.getElementById('films');
+for (const f of FILMS.slice().reverse()) {
+  const el = document.createElement('article'); el.className = 'film';
+  el.innerHTML = `
+    <div class="player">
+      <img src="${f.poster}" alt="Still from ${esc(f.title)}" loading="lazy">
+      <button class="play" aria-label="Play ${esc(f.title)}"><span></span></button>
+      <div class="len">${f.len}</div>
+    </div>
+    <div class="info">
+      <span class="season" style="background:${f.color}">SEASON ${f.n}</span>
+      <h2>${esc(f.title)}</h2><div class="zh">${f.zh}</div>
+      <p>${esc(f.about)}</p>
+      <ul class="chapters">${f.ch.map(([t, c], i) => `<li><button data-t="${t}"><b>${mmss(t)}</b>${esc(c)}</button></li>`).join('')}</ul>
+      <div class="links">${f.links.map(([l, p]) => `<a href="${REPO}${p}">${l}</a>`).join('')}</div>
+    </div>`;
+  const player = el.querySelector('.player');
+  const play = (start = 0) => {
+    player.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.id}?autoplay=1&rel=0&cc_load_policy=1&start=${start}" title="${esc(f.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  };
+  el.querySelector('button.play').onclick = () => play(0);
+  el.querySelectorAll('.chapters button').forEach(b => b.onclick = () => { play(+b.dataset.t); player.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+  root.appendChild(el);
+}
+</script>
+</body>
+</html>
