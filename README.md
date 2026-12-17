@@ -36,3 +36,14 @@ To change the voice, edit `film/lines.json` and run lemo-opuscar's `core/tts/tts
 - Brick geometry and plastic materials (`film/bricks.js`) and the render pipeline: lemo-opuscar by Lemomo, MIT License
 - Wood texture and desk lamp: Poly Haven, CC0 · Voice: Kokoro TTS (Apache-2.0) · Font: Fredoka (SIL OFL 1.1)
 - Spider-Man, Minecraft and LEGO are trademarks of their owners; this is a child's home story with generic, brick-built toys and is not affiliated with them.
+
+## Season 2: Battle for the Bed Base / 第二季：床上基地保卫战
+
+Spider-Man's zombie crew attacks the base Steve and Ricky built on the bed. A giant raptor joins in, a new villain in a spiky helmet goes after the pet cow, and the Owner of the game bans the crew forever. The film is 1:50 long, in English, in the same brick-toy style as season 1.
+
+| Folder | What's inside |
+|---|---|
+| `season2/story.md` | The season 2 story in English and Chinese |
+| `season2/film/` | Film source (`films/ricky2` in lemo-opuscar): the bed set, the raptor, the villain's helmet and staff, the pickaxe, the blocks and the ban sign (`figs2.js`), plus the narration voices, music and mix scripts |
+
+To build it, copy `season2/film/` to `films/ricky2` in a lemo-opuscar checkout. Then run `python3 music.py`, `node core/render/events.mjs films/ricky2 --q ev=1`, `python3 mix.py`, `node core/render/video.mjs films/ricky2`, and `sh core/render/mux.sh`, the same steps as season 1. The finished mp4 (76 MB) isn't kept in the repo.
