@@ -91,7 +91,7 @@ for (const f of FILMS.slice().reverse()) {
     </div>`;
   const player = el.querySelector('.player');
   const play = (start = 0) => {
-    player.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.id}?autoplay=1&rel=0&cc_load_policy=1&start=${start}" title="${esc(f.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    player.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.id}?autoplay=1&rel=0&start=${start}" title="${esc(f.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
   };
   el.querySelector('button.play').onclick = () => play(0);
   el.querySelectorAll('.chapters button').forEach(b => b.onclick = () => { play(+b.dataset.t); player.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
