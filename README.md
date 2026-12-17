@@ -1,49 +1,55 @@
-# The Secret Zombie Operation
+# Ricky's Zombie Stories / 家宝的僵尸故事
 
-A story told by Ricky (家宝), age 8, together with Gemini, made into a brick-toy animation and a printable comic.
-Mr. Momo is Ricky's stuffed cow; everyone else comes from his brick minifigures and parts, in a blocky,
-Minecraft-style world.
+Stories told by Ricky (家宝), age 8, together with Gemini, made into brick-toy animations. Mr. Momo is Ricky's stuffed cow. Everyone else comes from his brick minifigures and parts, in a blocky world like Minecraft.
 
-家宝（8 岁）和 Gemini 一起讲的故事，做成了积木玩具风格的动画和可以打印的漫画书。
+家宝（8 岁）和 Gemini 一起讲的故事，做成了积木玩具风格的动画。
 
-| Folder | What is in it |
+## What's in the repo / 目录
+
+```
+season1/                  The Secret Zombie Operation（蜘蛛侠的秘密僵尸行动）
+  story.md                the story: six chapters, English + 中文
+  film/                   animation source, 2:30 (set on Ricky's desk)
+  comic/                  printable comic book: color + grayscale PDFs, and build.mjs
+season2/                  Battle for the Bed Base（床上基地保卫战）
+  story.md                the story: three chapters + epilogue, English + 中文
+  film/                   animation source, 1:50 (set on Ricky's bed)
+LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
+```
+
+Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar). It holds:
+
+| File | What it does |
 |---|---|
-| `story/` | The story, six chapters, English with a Chinese translation |
-| `film/` | Source of the 150-second animation (three.js, rendered frame by frame), narration lines, voice clips, score and sound-effect scripts |
-| `comic/` | The comic book PDF (one panel per narration line, six panels a page), US Letter, ready to print |
+| `story.js` | Timeline: narration lines and their times, chapters, shots |
+| `main.js` | Characters' movements, cameras, subtitles and title cards |
+| `set.js` | The set (desk or bed) and the brick base or town |
+| `figs.js`, `figs2.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
+| `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
+| `index.html` | The page that renders the film |
 
-## Building the film
+The finished videos (about 80–95 MB each) aren't kept here. They're on the Mac in `~/Downloads/ricky-film/`.
 
-The film runs on the toolkit of [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) (MIT), whose Brick Toy
-style it adapts.
+## Building a film / 怎么生成
 
 ```sh
 git clone https://github.com/lemomo-ai/lemo-opuscar && cd lemo-opuscar && npm install
-cp -r /path/to/ricky-zombie-story/film films/ricky
-node core/render/still.mjs films/ricky 54                 # one still
-python films/ricky/music.py && node core/render/events.mjs films/ricky --q ev=1 && python films/ricky/mix.py
-node core/render/video.mjs films/ricky --fps 24 --workers 4 --out films/ricky/out/video24.mp4
-sh core/render/mux.sh films/ricky/out/video24.mp4 films/ricky/mix.wav secret-zombie-operation.mp4 24
+cp -r /path/to/ricky-zombie-story/season2/film films/ricky2      # season 1: season1/film → films/ricky
+F=films/ricky2
+node core/render/still.mjs $F 36.5                               # one still to check
+python3 $F/music.py && node core/render/events.mjs $F --q ev=1 && python3 $F/mix.py
+node core/render/video.mjs $F --fps 24 --workers 4 --out $F/out/video.mp4
+sh core/render/mux.sh $F/out/video.mp4 $F/mix.wav battle-for-the-bed-base.mp4 24
 ```
 
-Render on a machine with a GPU (about 7 minutes on an Apple-silicon Mac; software rendering takes hours).
-`?lq=1` renders a quick low-quality preview, `?nohud=1` leaves out subtitles and cards (used for the comic).
-To change the voice, edit `film/lines.json` and run lemo-opuscar's `core/tts/tts.py film/lines.json film/voices`.
+Render on a machine with a GPU. It takes about 7 minutes on an Apple-silicon Mac, while software rendering takes hours. Add `?lq=1` for a quick low-quality preview, or `?nohud=1` to leave out subtitles and cards (the comic uses this). To change a voice, edit `lines.json` and run `core/tts/tts.py <film>/lines.json <film>/voices`.
+
+The comic is built with `LEMO=/path/to/lemo-opuscar IMG=<stills> node season1/comic/build.mjs out.pdf`. For the print-tuned grayscale version, run `gray_prep.py` first and add `GRAY=1`.
 
 ## Credits
 
-- Story: Ricky, age 8 (told with Mr. Momo)
-- Brick geometry and plastic materials (`film/bricks.js`) and the render pipeline: lemo-opuscar by Lemomo, MIT License
+- Stories: Ricky, age 8 (told with Mr. Momo)
+- Brick geometry, plastic materials and the render pipeline: lemo-opuscar by Lemomo, MIT License
 - Wood texture and desk lamp: Poly Haven, CC0 · Voice: Kokoro TTS (Apache-2.0) · Font: Fredoka (SIL OFL 1.1)
-- Spider-Man, Minecraft and LEGO are trademarks of their owners; this is a child's home story with generic, brick-built toys and is not affiliated with them.
-
-## Season 2: Battle for the Bed Base / 第二季：床上基地保卫战
-
-Spider-Man's zombie crew attacks the base Steve and Ricky built on the bed. A giant raptor joins in, a new villain in a spiky helmet goes after the pet cow, and the Owner of the game bans the crew forever. The film is 1:50 long, in English, in the same brick-toy style as season 1.
-
-| Folder | What's inside |
-|---|---|
-| `season2/story.md` | The season 2 story in English and Chinese |
-| `season2/film/` | Film source (`films/ricky2` in lemo-opuscar): the bed set, the raptor, the villain's helmet and staff, the pickaxe, the blocks and the ban sign (`figs2.js`), plus the narration voices, music and mix scripts |
-
-To build it, copy `season2/film/` to `films/ricky2` in a lemo-opuscar checkout. Then run `python3 music.py`, `node core/render/events.mjs films/ricky2 --q ev=1`, `python3 mix.py`, `node core/render/video.mjs films/ricky2`, and `sh core/render/mux.sh`, the same steps as season 1. The finished mp4 (76 MB) isn't kept in the repo.
+- Spider-Man, Minecraft and LEGO are trademarks of their owners. This is a child's home story with generic, brick-built toys, and it isn't affiliated with them.
