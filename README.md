@@ -14,6 +14,9 @@ season1/                  The Secret Zombie Operation（蜘蛛侠的秘密僵尸
 season2/                  Battle for the Bed Base（床上基地保卫战）
   story.md                the story: three chapters + epilogue, English + 中文
   film/                   animation source, 1:50 (set on Ricky's bed)
+season3/                  The Three Owners and the Hacker Patrol（三位服主和黑客巡逻队）
+  story.md                the story: six chapters, English + 中文
+  film/                   animation source, 2:01 (same bed base)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
 
@@ -24,7 +27,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js`, `figs2.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js`, `figs2.js`, `figs3.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
