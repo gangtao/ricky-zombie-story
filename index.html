@@ -12,32 +12,37 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.55 'Fredoka', ui-rounded, system-ui, sans-serif;
   background-image: radial-gradient(circle at 12px 12px, rgba(255,255,255,.035) 6px, transparent 7px); background-size: 24px 24px; }
-header { text-align: center; padding: 56px 20px 28px; }
+header { text-align: center; padding: 30px 20px 18px; }
 .studs { display: inline-flex; gap: 10px; margin-bottom: 14px; }
 .studs i { width: 30px; height: 16px; border-radius: 5px; display: block; box-shadow: inset 0 -4px rgba(0,0,0,.2); }
-h1 { margin: 0; font-weight: 700; font-size: clamp(34px, 6vw, 60px); line-height: 1.1; }
+h1 { margin: 0; font-weight: 700; font-size: clamp(30px, 5vw, 46px); line-height: 1.1; }
 h1 small { display: block; font-size: .42em; font-weight: 500; color: var(--yellow); margin-top: 10px; letter-spacing: .04em; }
-.lead { max-width: 640px; margin: 18px auto 0; color: var(--dim); }
-main { max-width: 1040px; margin: 0 auto; padding: 8px 20px 40px; display: grid; gap: 34px; }
-.film { background: var(--card); border-radius: 22px; overflow: hidden; box-shadow: 0 10px 0 rgba(0,0,0,.25); }
+.lead { max-width: 640px; margin: 10px auto 0; color: var(--dim); font-size: 15px; }
+main { max-width: 1280px; margin: 0 auto; padding: 8px 20px 40px; display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); align-items: start; }
+#modal { position: fixed; inset: 0; background: rgba(8,10,14,.86); display: none; align-items: center; justify-content: center; z-index: 9; padding: 3vw; }
+#modal.on { display: flex; }
+#modal .box { width: min(1200px, 100%, calc((100vh - 80px) * 16 / 9)); aspect-ratio: 16 / 9; position: relative; }
+#modal iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 12px; background: #000; }
+#modal .x { position: absolute; right: -6px; top: -46px; font: 700 30px/1 Fredoka, sans-serif; color: #fff; background: none; border: 0; cursor: pointer; }
+.film { background: var(--card); border-radius: 16px; overflow: hidden; box-shadow: 0 10px 0 rgba(0,0,0,.25); }
 .player { position: relative; aspect-ratio: 16 / 9; background: #000; }
 .player img, .player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
 .player button.play { position: absolute; inset: 0; width: 100%; border: 0; background: linear-gradient(transparent 55%, rgba(0,0,0,.55)); cursor: pointer; padding: 0; }
-.player button.play span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 92px; height: 92px; border-radius: 50%; background: var(--red); box-shadow: 0 6px 0 #8f150f; transition: transform .15s; }
-.player button.play span::after { content: ''; position: absolute; left: 36px; top: 27px; border-left: 30px solid #fff; border-top: 19px solid transparent; border-bottom: 19px solid transparent; }
+.player button.play span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 60px; height: 60px; border-radius: 50%; background: var(--red); box-shadow: 0 6px 0 #8f150f; transition: transform .15s; }
+.player button.play span::after { content: ''; position: absolute; left: 23px; top: 17px; border-left: 20px solid #fff; border-top: 13px solid transparent; border-bottom: 13px solid transparent; }
 .player button.play:hover span { transform: translate(-50%, -50%) scale(1.08); }
-.player .len { position: absolute; right: 14px; bottom: 12px; background: rgba(0,0,0,.65); padding: 2px 10px; border-radius: 8px; font-size: 15px; pointer-events: none; }
-.info { padding: 22px 26px 26px; }
-.season { display: inline-block; font-weight: 700; font-size: 14px; letter-spacing: .08em; color: #fff; padding: 3px 12px; border-radius: 8px; }
-h2 { margin: 10px 0 2px; font-size: clamp(24px, 3.4vw, 32px); font-weight: 700; line-height: 1.2; }
-.zh { color: var(--yellow); font-size: 17px; }
-.info p { margin: 10px 0 0; color: var(--dim); }
-.chapters { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
-.chapters button { font: inherit; font-size: 15px; color: var(--ink); background: #343a46; border: 0; border-radius: 10px; padding: 6px 12px; cursor: pointer; }
+.player .len { position: absolute; right: 10px; bottom: 8px; background: rgba(0,0,0,.65); padding: 2px 10px; border-radius: 8px; font-size: 13px; pointer-events: none; }
+.info { padding: 12px 16px 16px; }
+.season { display: inline-block; font-weight: 700; font-size: 12px; letter-spacing: .08em; color: #fff; padding: 3px 12px; border-radius: 8px; }
+h2 { margin: 6px 0 0; font-size: 20px; font-weight: 700; line-height: 1.2; }
+.zh { color: var(--yellow); font-size: 14px; }
+.info p { margin: 6px 0 0; color: var(--dim); font-size: 14px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.chapters { display: flex; flex-wrap: wrap; gap: 5px; margin: 10px 0 0; padding: 0; list-style: none; }
+.chapters button { font: inherit; font-size: 12.5px; color: var(--ink); background: #343a46; border: 0; border-radius: 8px; padding: 3px 8px; cursor: pointer; }
 .chapters button:hover { background: #414858; }
 .chapters b { color: var(--yellow); font-weight: 600; margin-right: 6px; }
-.links { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; }
-.links a { color: var(--ink); text-decoration: none; border: 2px solid #4a5160; border-radius: 10px; padding: 6px 14px; font-size: 15px; }
+.links { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
+.links a { color: var(--ink); text-decoration: none; border: 2px solid #4a5160; border-radius: 8px; padding: 3px 10px; font-size: 13px; }
 .links a:hover { border-color: var(--yellow); }
 footer { max-width: 760px; margin: 0 auto; padding: 10px 20px 60px; text-align: center; color: #8a909b; font-size: 14px; }
 footer a { color: #b7bcc6; }
@@ -50,6 +55,7 @@ footer a { color: #b7bcc6; }
   <p class="lead">Stories told by Ricky, age 8, together with Mr. Momo, his stuffed cow. Every character is a little brick-built toy in a blocky world.</p>
 </header>
 <main id="films"></main>
+<div id="modal" role="dialog" aria-label="Video player"><div class="box"><button class="x" aria-label="Close">✕</button></div></div>
 <footer>
   Stories by Ricky, age 8. Brick toy style after <a href="https://github.com/lemomo-ai/lemo-opuscar">lemo-opuscar</a> (MIT). Voice: Kokoro TTS. Original music and sound effects.<br>
   The characters are generic brick-built toys. This home story is not affiliated with Marvel, Minecraft or LEGO.<br>
@@ -77,7 +83,10 @@ const FILMS = [
 ];
 const mmss = s => Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const root = document.getElementById('films');
+const root = document.getElementById('films'), modal = document.getElementById('modal');
+const closeModal = () => { modal.classList.remove('on'); modal.querySelector('iframe')?.remove(); };
+modal.onclick = e => { if (e.target === modal || e.target.classList.contains('x')) closeModal(); };
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 for (const f of FILMS.slice().reverse()) {
   const el = document.createElement('article'); el.className = 'film';
   el.innerHTML = `
@@ -95,10 +104,12 @@ for (const f of FILMS.slice().reverse()) {
     </div>`;
   const player = el.querySelector('.player');
   const play = (start = 0) => {
-    player.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.id}?autoplay=1&rel=0&start=${start}" title="${esc(f.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    const box = modal.querySelector('.box'); box.querySelector('iframe')?.remove();
+    box.insertAdjacentHTML('beforeend', `<iframe src="https://www.youtube-nocookie.com/embed/${f.id}?autoplay=1&rel=0&start=${start}" title="${esc(f.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`);
+    modal.classList.add('on');
   };
   el.querySelector('button.play').onclick = () => play(0);
-  el.querySelectorAll('.chapters button').forEach(b => b.onclick = () => { play(+b.dataset.t); player.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+  el.querySelectorAll('.chapters button').forEach(b => b.onclick = () => play(+b.dataset.t));
   root.appendChild(el);
 }
 </script>
