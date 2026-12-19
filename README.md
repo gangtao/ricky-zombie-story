@@ -26,6 +26,9 @@ season4/                  The Server Showdown: Ricky & Mr. Momo（服务器大�
 season5/                  The Dream World: Iron Man, the Stalker Mech & Spider-Man（梦境世界）
   story.md                the story: four chapters, English + 中文 (to be continued)
   film/                   animation source, 1:47 (same bed, with a green chair, a starry rug and a dream bubble)
+season6/                  Don't Splash! The Parkour Race & the Hacker Ban（别溅水！）
+  story.md                the story: five chapters, English + 中文
+  film/                   animation source, 2:04 (parkour pillars on the quilt, a splash pool on the base)
 index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
@@ -37,7 +40,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js` … `figs5.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js` … `figs6.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
