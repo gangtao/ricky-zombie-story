@@ -32,6 +32,9 @@ season6/                  Don't Splash! The Parkour Race & the Hacker Ban（别�
 season7/                  The Cosmic Drift: The Great Hacker Hunt（宇宙漂流）
   story.md                the story: five chapters, English + 中文 (to be continued)
   film/                   animation source, 2:50 (space, the void, the pool, Rivals, the Backrooms, a blocky world)
+season8/                  The Hero and the Impostor: A Spaceship Mystery（英雄与内鬼）
+  story.md                the story: four chapters, English + 中文
+  film/                   animation source, 2:30 (a spaceship deck on the base, meeting table, votes and clues)
 index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
@@ -43,7 +46,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js` … `figs7.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js` … `figs8.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
