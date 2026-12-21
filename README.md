@@ -61,7 +61,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js` … `figs12.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js` … `figs13.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
