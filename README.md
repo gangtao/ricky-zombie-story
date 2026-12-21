@@ -36,9 +36,11 @@ season8/                  The Hero and the Impostor: A Spaceship Mystery（英�
   story.md                the story: four chapters, English + 中文
   film/                   animation source, 2:30 (a spaceship deck on the base, meeting table, votes and clues)
 season9/                  The Epic Gaming Day: Mr. Toast, Snaky & Mr. Moo Moo（超级游戏日）
-season10/                 The Nether Invasion: Three Days to Invade（下界大入侵）
   story.md                the story: five chapters, English + 中文
   film/                   animation source, 2:17 (a fishing pond, Bed Wars islands, a fighting ring, a splash course, bedtime)
+season10/                 The Nether Invasion: Three Days to Invade（下界大入侵）
+  story.md                the story: four chapters, English + 中文
+  film/                   animation source, 2:17 (a crowded town, a planning table, the Nether island, a fireball launcher, the fortress gate)
 index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
