@@ -50,9 +50,6 @@ season12/                 The Portal Adventure: Speed Run for Pets（传送门�
 season13/                 The Great Vent Escape: Locked in a Cage（通风管大逃亡）
   story.md                the story: four chapters, English + 中文
   film/                   animation source, 2:07 (a cage at night, the robot factory, the air vent, guards, a melt ray, a portal home)
-season14/                 The Big Meltdown: The Weapon Vault（大熔化）
-  story.md                the story: four chapters, English
-  film/                   animation source, 2:16 (a new bridge between servers, a weapon vault, the Hulkbuster rebuilt, a mega melt ray)
 index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
@@ -64,7 +61,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js` … `figs14.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js` … `figs13.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
