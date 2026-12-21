@@ -47,6 +47,9 @@ season11/                 Iron Man's Revenge: The Hulkbuster Battle（钢铁侠�
 season12/                 The Portal Adventure: Speed Run for Pets（传送门大冒险）
   story.md                the story: four chapters and an ending, English + 中文
   film/                   animation source, 2:16 (a portal, a tunnel of blocks, robot guards, pets, a race track, back home)
+season13/                 The Great Vent Escape: Locked in a Cage（通风管大逃亡）
+  story.md                the story: four chapters, English + 中文
+  film/                   animation source, 2:07 (a cage at night, the robot factory, the air vent, guards, a melt ray, a portal home)
 index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
