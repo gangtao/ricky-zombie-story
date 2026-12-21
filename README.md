@@ -41,6 +41,9 @@ season9/                  The Epic Gaming Day: Mr. Toast, Snaky & Mr. Moo Moo（
 season10/                 The Nether Invasion: Three Days to Invade（下界大入侵）
   story.md                the story: four chapters, English + 中文
   film/                   animation source, 2:17 (a crowded town, a planning table, the Nether island, a fireball launcher, the fortress gate)
+season11/                 Iron Man's Revenge: The Hulkbuster Battle（钢铁侠的复仇）
+  story.md                the story: four chapters, English + 中文
+  film/                   animation source, 2:46 (the Nether fortress, a robot minion, the Hulkbuster army, a super beam, the dark armor)
 index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
@@ -52,7 +55,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js` … `figs10.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js` … `figs11.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
