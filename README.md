@@ -50,6 +50,18 @@ season12/                 The Portal Adventure: Speed Run for Pets（传送门�
 season13/                 The Great Vent Escape: Locked in a Cage（通风管大逃亡）
   story.md                the story: four chapters, English + 中文
   film/                   animation source, 2:07 (a cage at night, the robot factory, the air vent, guards, a melt ray, a portal home)
+season14/                 The Mayor's Tournament: Who Will Win the Mayor's Power?（市长锦标赛）
+  story.md                the story: four chapters, English
+  film/                   animation source, 2:38 (the mayor's giant boxes, a ring, server battles, Ricky becomes mayor)
+season15/                 The Great Cage Escape: Kidnapped by Batman and Iron Man（笼子大逃亡）
+  story.md                the story: four chapters, English
+  film/                   animation source, 1:54 (a kidnapping at night, a cage, the air vent, a mirror hammer, robots, back to the fortress)
+season16/                 The Server Challenge: And the Three Mayor Tower（服务器挑战赛）
+  story.md                the story: four chapters, English
+  film/                   animation source, 2:44 (Ricky's own contest, a hacker in disguise, a four-team final, the Three Mayor Tower)
+season17/                 Iron Man's Invasion: And the Big Party（钢铁侠入侵与大派对）
+  story.md                the story: four chapters, English
+  film/                   animation source, 3:04 (all servers against the invasion, a party with games, heroes turned bad, a bigger server)
 index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
@@ -61,7 +73,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js` … `figs13.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js` … `figs17c.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
