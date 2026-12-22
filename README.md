@@ -62,6 +62,9 @@ season16/                 The Server Challenge: And the Three Mayor Tower（服�
 season17/                 Iron Man's Invasion: And the Big Party（钢铁侠入侵与大派对）
   story.md                the story: four chapters, English
   film/                   animation source, 3:04 (all servers against the invasion, a party with games, heroes turned bad, a bigger server)
+season18/                 The Pet Party: Who Is the Strongest Pet?（宠物派对）
+  story.md                the story: four chapters, English
+  film/                   animation source, 3:03 (a pet contest, a very bad pet, Mr. Toast's fire, pet games, the super combo, bedtime)
 index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
@@ -73,7 +76,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js` … `figs17c.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js` … `figs18.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
