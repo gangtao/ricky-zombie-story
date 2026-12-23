@@ -74,6 +74,9 @@ season20/                 Dark Fusion: The Three Mayors Save the Galaxy（黑暗
 season21/                 The Great Server Tour: The Kindest Mayor（服务器大巡游，最善良的市长）
   story.md                the story: five chapters, English
   film/                   animation source, 2:08 (the miner, pet, cool and normal servers, a banned villain, a giant campfire, the kindest mayor)
+season22/                 The Double Ban Hammer: The Mayor's Birthday（双锤封禁，市长的生日）
+  story.md                the story: four chapters, English
+  film/                   animation source, 2:00 (a tiny server, hackers and robots, Captain America, two hammers at once, a birthday party)
 index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
@@ -85,7 +88,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js` … `figs21.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js` … `figs22.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
