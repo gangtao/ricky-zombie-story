@@ -72,8 +72,8 @@ season20/                 Dark Fusion: The Three Mayors Save the Galaxy（黑暗
   story.md                the story: four chapters, English
   film/                   animation source, 2:12 (two Hulkbusters, a beam clash, dark fusion, a crack in the sky, the giant mayor hammer)
 season21/                 The Great Server Tour: The Kindest Mayor（服务器大巡游，最善良的市长）
-  story.md                the story: four chapters, English
-  film/                   animation source, 2:12 (two Hulkbusters, a beam clash, dark fusion, a crack in the sky, the giant mayor hammer)
+  story.md                the story: five chapters, English
+  film/                   animation source, 2:08 (the miner, pet, cool and normal servers, a banned villain, a giant campfire, the kindest mayor)
 index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
