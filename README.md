@@ -89,6 +89,9 @@ season25/                 The Supreme CDO: The Glitch and the Four Legends（至
 season26/                 The Unmatched Champion: The Complete Saga（无敌冠军，泰坦大战与光环之剑）
   story.md                the story as Ricky told it, and the choices made for the film
   film/                   3:27; the Nether invasion, a speed run, the melted Hulkbuster, the Aura Sword against four titans, and Ricky becomes the champion
+season27/                 The Hulkbuster Showdown: The Secret of the Middle Core（反浩克对决，中间核心的秘密）
+  story.md                the story as Ricky told it, and the choices made for the film
+  film/                   4:08; the unstable core, homing beams, a dancing Hulkbuster, a victory spa, and a news broadcast to every server
 index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
@@ -100,7 +103,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js` … `figs26.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js` … `figs27.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
