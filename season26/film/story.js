@@ -1,0 +1,167 @@
+// Timeline for "The Unmatched Champion" — season 26 of a story by Ricky, age 8.
+export const DUR = 207;
+export const ANIM_FPS = 12;
+export const q = t => Math.floor(t * ANIM_FPS + 1e-6) / ANIM_FPS;
+export const qc = t => Math.ceil(t * ANIM_FPS - 1e-6) / ANIM_FPS;
+
+export const TITLE = 'The Unmatched Champion';
+export const SUBTITLE = 'The Complete Saga';
+// when each narration line starts
+export const L = {"v01": 0.6, "v02": 8.8, "v03": 14.76, "v04": 23.23, "v05": 30.8, "v06": 39.28, "v07": 45.82, "v08": 50.87, "v09": 56.81, "v10": 68.17, "v11": 74.69, "v12": 83.61, "v13": 94.55, "v14": 101.16, "v15": 114.14, "v16": 123.12, "v17": 128.44, "v18": 136.48, "v19": 143.33, "v20": 152.46, "v21": 160.53, "v22": 166.09, "v23": 172.89, "v24": 181.44, "v25": 187.68, "v26": 193.15};
+export const VO = [
+  { id: 'v01', t: 0.6 },
+  { id: 'v02', t: 8.8 },
+  { id: 'v03', t: 14.76 },
+  { id: 'v04', t: 23.23 },
+  { id: 'v05', t: 30.8 },
+  { id: 'v06', t: 39.28 },
+  { id: 'v07', t: 45.82 },
+  { id: 'v08', t: 50.87 },
+  { id: 'v09', t: 56.81 },
+  { id: 'v10', t: 68.17 },
+  { id: 'v11', t: 74.69 },
+  { id: 'v12', t: 83.61 },
+  { id: 'v13', t: 94.55 },
+  { id: 'v14', t: 101.16 },
+  { id: 'v15', t: 114.14 },
+  { id: 'v16', t: 123.12 },
+  { id: 'v17', t: 128.44 },
+  { id: 'v18', t: 136.48 },
+  { id: 'v19', t: 143.33 },
+  { id: 'v20', t: 152.46 },
+  { id: 'v21', t: 160.53 },
+  { id: 'v22', t: 166.09 },
+  { id: 'v23', t: 172.89 },
+  { id: 'v24', t: 181.44 },
+  { id: 'v25', t: 187.68 },
+  { id: 'v26', t: 193.15 },
+];
+export const PLACES = [[0, "day"], [30.1, "nether"], [45.12, "realm"], [56.11, "race"], [73.99, "battle"], [113.44, "rank"], [122.42, "tower"], [135.78, "glitch"], [151.76, "forge"], [159.83, "glitch"], [172.19, "final"]];
+export const CHAPTERS = [[8.5, "CHAPTER 1", "The Nether Invasion"], [50.17, "CHAPTER 2", "The Speed Run"], [73.99, "CHAPTER 3", "Iron Man's Revenge"], [113.44, "CHAPTER 4", "Infinite Aura"], [135.78, "CHAPTER 5", "The Aura Sword"], [172.19, "CHAPTER 6", "The Unmatched Champion"]];
+// the moments things happen
+export const T = {
+ "title": [
+  3.6,
+  7.2
+ ],
+ "full": 12.26,
+ "plan": 18.77,
+ "opt": [
+  23.23,
+  25.25,
+  27.21
+ ],
+ "perfect": 28.41,
+ "join": 33.83,
+ "charge": 34.42,
+ "bowl": 35.14,
+ "grab": 39.62,
+ "fb": [
+  42.34,
+  43.09,
+  43.84
+ ],
+ "merge": 47.04,
+ "portal": 51.63,
+ "jump": 53.07,
+ "zip": 59.49,
+ "tele": 61.16,
+ "grind": 62.17,
+ "lvl": 66.47,
+ "blink": 70.49,
+ "iron": 75.36,
+ "army": 78.26,
+ "hulk": 80.04,
+ "web": 84.36,
+ "goku": 86.27,
+ "dodge": 88.73,
+ "fast": 90.84,
+ "all": 96.7,
+ "wrap": 101.56,
+ "loop": 103.31,
+ "melt": 104.92,
+ "flee": 109.69,
+ "higher": 116.09,
+ "anti": 119.3,
+ "fell": 123.12,
+ "heart": 124.23,
+ "aura": 129.64,
+ "drain": 130.85,
+ "pop": 133.98,
+ "blur": 137.79,
+ "wake": 139.75,
+ "clash": 146.51,
+ "forge": 154.83,
+ "sword": 156.92,
+ "slash": [
+  162.6,
+  163.3,
+  164.0
+ ],
+ "swing": 167.7,
+ "win": 168.1,
+ "crown": 183.31,
+ "grow": 188.76,
+ "guard": 193.15,
+ "forever": 195.08,
+ "end": 200.0
+};
+export const SHOTS = [
+  [0, 8.1, 'open'],
+  [8.1, 14.06, 'crowd'],
+  [14.06, 22.53, 'plan'],
+  [22.53, 28.26, 'choose'],
+  [28.26, 30.1, 'perfect'],
+  [30.1, 34.12, 'join'],
+  [34.12, 38.58, 'charge'],
+  [38.58, 42.09, 'farm'],
+  [42.09, 45.12, 'boomF'],
+  [45.12, 48.24, 'merge'],
+  [48.24, 50.17, 'realm'],
+  [50.17, 52.87, 'portal'],
+  [52.87, 56.11, 'jump'],
+  [56.11, 61.97, 'owners'],
+  [61.97, 67.47, 'grind'],
+  [67.47, 70.14, 'start'],
+  [70.14, 71.89, 'blink'],
+  [71.89, 73.99, 'won'],
+  [73.99, 78.16, 'ironA'],
+  [78.16, 79.74, 'army'],
+  [79.74, 82.91, 'hulk'],
+  [82.91, 85.77, 'web'],
+  [85.77, 88.53, 'goku'],
+  [88.53, 93.85, 'dodge'],
+  [93.85, 96.5, 'beamA'],
+  [96.5, 100.46, 'beamB'],
+  [100.46, 104.62, 'wrap'],
+  [104.62, 108.89, 'melt'],
+  [108.89, 113.44, 'flee'],
+  [113.44, 115.99, 'rankA'],
+  [115.99, 122.42, 'rankB'],
+  [122.42, 124.03, 'kind'],
+  [124.03, 127.74, 'heart'],
+  [127.74, 130.65, 'aura'],
+  [130.65, 135.78, 'drain'],
+  [135.78, 139.55, 'blur'],
+  [139.55, 142.63, 'wake'],
+  [142.63, 146.31, 'versus'],
+  [146.31, 151.76, 'clash'],
+  [151.76, 156.72, 'forgeA'],
+  [156.72, 159.83, 'forgeB'],
+  [159.83, 165.39, 'cut'],
+  [165.39, 167.3, 'ready'],
+  [167.3, 169.7, 'swing'],
+  [169.7, 172.19, 'after'],
+  [172.19, 180.74, 'worlds'],
+  [180.74, 186.98, 'crown'],
+  [186.98, 192.45, 'grow'],
+  [192.45, 194.88, 'guard'],
+  [194.88, 200.0, 'forever'],
+  [200.0, 207, 'endcard'],
+];
+export const shotAt = t => SHOTS.find(s => t >= s[0] && t < s[1]) || SHOTS[SHOTS.length - 1];
+export const placeAt = t => PLACES.filter(p => t >= p[0]).pop()[1];
+export const CREDITS = [
+  'Story by Ricky, age 8 (told with Mr. Momo)',
+  'Brick Toy style after lemo-opuscar (MIT) · wood: Poly Haven, CC0 · voice: Kokoro TTS',
+];
