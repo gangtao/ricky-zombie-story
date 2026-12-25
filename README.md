@@ -92,6 +92,9 @@ season26/                 The Unmatched Champion: The Complete Saga（无敌冠�
 season27/                 The Hulkbuster Showdown: The Secret of the Middle Core（反浩克对决，中间核心的秘密）
   story.md                the story as Ricky told it, and the choices made for the film
   film/                   4:08; the unstable core, homing beams, a dancing Hulkbuster, a victory spa, and a news broadcast to every server
+season28/                 The Hulkbuster Comes Back: And Still Stable!（反浩克回来了，还是很稳）
+  story.md                the story as Ricky told it, and the choices made for the film
+  film/                   3:24; armor that stays stable at 100%, a run on air, Spider-Man's web, two victory parties, a trappy mineshaft and the knife tower
 index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
@@ -103,7 +106,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js` … `figs27.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js` … `figs28.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
