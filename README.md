@@ -99,10 +99,14 @@ season29/                 Doom's Island: The Search for Mr. Moo Moo（末日岛�
   story.md                the story as Ricky told it, and the choices made for the film
   film/                   3:27; a glass spaceship submarine, endless minions, deadly water under the ocean, and one last wave against the Doom's King
 season30/                 The Country Sucker Hulkbuster: Ricky Takes On the World（会吸走国家力量的反浩克）
-season31/                 Ricky vs. Dad, and Iron Man's Lab: The Homing Beam and the Portal（和爸爸对战，掉进钢铁侠的实验室）
-season32/                 The Snaky Mech: Error! Error! Stable Again!（Snaky 机甲）
   story.md                the story as Ricky told it, and the choices made for the film
   film/                   3:54; a trip to China, Hawaii and Canada, a friendly world challenge, a Hulkbuster that sucks up power, four hammers, six confetti cannons and two birthdays
+season31/                 Ricky vs. Dad, and Iron Man's Lab: The Homing Beam and the Portal（和爸爸对战，掉进钢铁侠的实验室）
+  story.md                the story as Ricky told it, and the choices made for the film
+  film/                   4:05; a friendly battle with Dad, a homing beam, heavier and heavier armor, a portal to Iron Man's lab, and a giant Hulkbuster made of every hero
+season32/                 The Snaky Mech: Error! Error! Stable Again!（Snaky 机甲对战反浩克）
+  story.md                the story as Ricky told it, and the choices made for the film
+  film/                   4:30; a workshop full of Hulkbuster pieces, a robot horse, a spider snake, a giant snake mech that gets hacked, and the biggest party yet
 hydra/                    The Hydra & the Gray Infection: The Final Battle（九头蛇大战灰色感染体，黏土和沙土风格）
   story.md                the narration, and the choices made for the film
   subtitles.en.srt        English subtitles
