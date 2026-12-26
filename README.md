@@ -98,6 +98,9 @@ season28/                 The Hulkbuster Comes Back: And Still Stable!（反浩�
 season29/                 Doom's Island: The Search for Mr. Moo Moo（末日岛，寻找 Mr. Moo Moo）
   story.md                the story as Ricky told it, and the choices made for the film
   film/                   3:27; a glass spaceship submarine, endless minions, deadly water under the ocean, and one last wave against the Doom's King
+season30/                 The Country Sucker Hulkbuster: Ricky Takes On the World（会吸走国家力量的反浩克）
+  story.md                the story as Ricky told it, and the choices made for the film
+  film/                   3:54; a trip to China, Hawaii and Canada, a friendly world challenge, a Hulkbuster that sucks up power, four hammers, six confetti cannons and two birthdays
 index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
@@ -109,7 +112,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js` … `figs29.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js` … `figs30.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
