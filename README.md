@@ -103,6 +103,10 @@ season31/                 Ricky vs. Dad, and Iron Man's Lab: The Homing Beam and
 season32/                 The Snaky Mech: Error! Error! Stable Again!（Snaky 机甲）
   story.md                the story as Ricky told it, and the choices made for the film
   film/                   3:54; a trip to China, Hawaii and Canada, a friendly world challenge, a Hulkbuster that sucks up power, four hammers, six confetti cannons and two birthdays
+hydra/                    The Hydra & the Gray Infection: The Final Battle（九头蛇大战灰色感染体，黏土和沙土风格）
+  story.md                the narration, and the choices made for the film
+  subtitles.en.srt        English subtitles
+  film/                   3:05; a pink and white sand hydra that turns into a ball, a castle, a giant dinosaur and a sand knight, against an immortal gray blob
 index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
@@ -118,6 +122,8 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
+
+`hydra/film/` is a clay film and has no bricks. `clay.js` models soft shapes that melt together and are re-meshed for every frame, `cast.js` has the characters and `cues.mjs` writes `events.json`. Render it with `--fps 12` (stop-motion) and mux it at 24.
 
 The finished videos (about 80–95 MB each) aren't kept here. They're on the Mac in `~/Downloads/ricky-film/`.
 

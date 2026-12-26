@@ -66,6 +66,7 @@ const FILMS = [
   { n: 28, id: 'ZvVoT-sJEUo', len: '3:24', title: 'The Hulkbuster Comes Back' },
   { n: 29, id: 'GbM6ZQGdf-M', len: '3:27', title: "Doom's Island" },
   { n: 30, id: '1pCOu9Ddngw', len: '3:54', title: 'The Country Sucker Hulkbuster' },
+  { tag: 'CLAY FILM', pic: 'hydra', id: 'GKUzsfAY0MI', len: '3:05', title: 'The Hydra & the Gray Infection' },
 ];
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const root = document.getElementById('films'), modal = document.getElementById('modal'), box = modal.querySelector('.box');
@@ -74,7 +75,7 @@ modal.onclick = e => { if (e.target === modal || e.target.classList.contains('x'
 document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
 for (const f of FILMS.slice().reverse()) {
   const el = document.createElement('button'); el.className = 'film';
-  el.innerHTML = `<div class="pic"><img src="site/s${f.n}.jpg" alt="" loading="lazy"><div class="len">${f.len}</div></div><div class="t"><b>SEASON ${f.n}</b><span>${esc(f.title)}</span></div>`;
+  el.innerHTML = `<div class="pic"><img src="site/${f.pic || 's' + f.n}.jpg" alt="" loading="lazy"><div class="len">${f.len}</div></div><div class="t"><b>${f.tag || 'SEASON ' + f.n}</b><span>${esc(f.title)}</span></div>`;
   el.onclick = () => {
     box.querySelector('iframe')?.remove();
     box.insertAdjacentHTML('beforeend', `<iframe src="https://www.youtube-nocookie.com/embed/${f.id}?autoplay=1&rel=0" title="${esc(f.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`);
