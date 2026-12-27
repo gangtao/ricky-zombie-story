@@ -107,6 +107,9 @@ season31/                 Ricky vs. Dad, and Iron Man's Lab: The Homing Beam and
 season32/                 The Snaky Mech: Error! Error! Stable Again!（Snaky 机甲对战反浩克）
   story.md                the story as Ricky told it, and the choices made for the film
   film/                   4:30; a workshop full of Hulkbuster pieces, a robot horse, a spider snake, a giant snake mech that gets hacked, and the biggest party yet
+season33/                 The Server Smash: The Heaviest Armor Ever（服务器碎成五座岛，史上最重的装甲）
+  story.md                the story as Ricky told it, and the choices made for the film
+  film/                   4:15; one giant smash breaks the server into islands, water slides, a mine with ten redstone, a 20-billion-pound armor, and the biggest party
 hydra/                    The Hydra & the Gray Infection: The Final Battle（九头蛇大战灰色感染体，黏土和沙土风格）
   story.md                the narration, and the choices made for the film
   subtitles.en.srt        English subtitles
@@ -122,7 +125,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js` … `figs32.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js` … `figs33.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
