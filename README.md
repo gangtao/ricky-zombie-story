@@ -1,8 +1,8 @@
 # Ricky's Stories / 家宝的故事会
 
-Stories told by Ricky (家宝), age 8, together with Gemini, made into animated films. It began with one zombie story, and it grew into 33 brick-toy seasons and two clay films.
+Stories told by Ricky (家宝), age 8, together with Gemini, made into animated films. It began with one zombie story, and it grew into 34 brick-toy seasons and two clay films.
 
-家宝（8 岁）和 Gemini 一起讲的故事，做成了动画片。最早只有一个僵尸故事，现在已经有 33 季积木动画和两部黏土动画。
+家宝（8 岁）和 Gemini 一起讲的故事，做成了动画片。最早只有一个僵尸故事，现在已经有 34 季积木动画和两部黏土动画。
 
 **Watch / 观看：https://gangtao.github.io/ricky-zombie-story/** Press **Play all** to watch every film in order, from the first one to the newest. 点 **Play all** 可以从第一部连续播放到最新一部。
 
@@ -11,7 +11,7 @@ Stories told by Ricky (家宝), age 8, together with Gemini, made into animated 
 - **Zombies and the bed base / 僵尸和床上基地**: where it all began, with Spider-Man's secret zombie army and the fort on Ricky's bed.
 - **Servers, hackers and mayors / 服务器、黑客和市长**: tournaments, ban hammers, server tours, and Ricky becoming mayor.
 - **Iron Man and the Hulkbuster / 钢铁侠和反浩克装甲**: the villain who always comes back with bigger armor.
-- **Ricky's plush friends / 毛绒玩具朋友**: Mr. Moo Moo the cow, Mr. Toast the dragon, Snaky the snake, Chill Bro the cat and Mr. Wolfy the wolf.
+- **Ricky's plush friends / 毛绒玩具朋友**: Mr. Moo Moo the cow, Mr. Toast the dragon, Snaky the snake, Chill Bro the cat, Mr. Wolfy the wolf and Wicky the panda.
 - **Adventures / 冒险**: space, a dream world, portals, a parkour race, a submarine and a trip around the world.
 - **Clay and sand / 黏土和沙土**: the Hydra and the gray infection, in a soft clay desert instead of bricks.
 
@@ -56,6 +56,7 @@ In the order they were made. The title opens the film on YouTube, and the folder
 | 32 | [The Snaky Mech](https://youtu.be/s3nzZfQoFhw)<br>Snaky 机甲对战反浩克 | 4:30 | A workshop full of Hulkbuster pieces, a robot horse, a spider snake, a giant snake mech that gets hacked, and the biggest party yet | [season32/](season32/) |
 | 33 | [The Server Smash](https://youtu.be/f1a-JkFcxEk)<br>服务器碎成五座岛，史上最重的装甲 | 4:15 | One giant smash breaks the server into islands, water slides, a mine with ten redstone, a 20-billion-pound armor, and the biggest party | [season33/](season33/) |
 | Clay | [The Return of the Gray Infection](https://youtu.be/HF3JuDmDpzs)<br>灰色感染体回来了，这次是队友 | 3:22 | The gray blob is a friend now, a smaller but stronger white one arrives, giant Ricky stretches it out, the Hydra is down to one head, then everybody goes to Hawaii | [hydra2/](hydra2/) |
+| 34 | [The Time Machine](https://youtu.be/FJRkQtiDAJo)<br>时光机，回到从前找秘密 | 4:50 | Everyone builds a time machine and goes back for the secrets they missed: a zombie lab under the bed base, a core that does nothing, a giant fish, a fake mustache and the real mayor server | [season34/](season34/) |
 
 ## What's in the repo / 目录
 
@@ -73,7 +74,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js` … `figs33.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js` … `figs34.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
