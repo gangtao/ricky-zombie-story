@@ -4,13 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ricky's Stories</title>
-<meta name="description" content="Brick-toy films of stories told by Ricky, age 8.">
+<meta name="description" content="Brick-toy and clay films of stories told by Ricky, age 8.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='22' width='56' height='34' rx='5' fill='%23e4231b'/%3E%3Crect x='12' y='10' width='16' height='14' rx='3' fill='%23e4231b'/%3E%3Crect x='36' y='10' width='16' height='14' rx='3' fill='%23e4231b'/%3E%3C/svg%3E">
 <style>
 @font-face { font-family: 'Fredoka'; src: url(site/fredoka-latin.woff2) format('woff2'); font-weight: 300 700; font-display: swap; }
 * { box-sizing: border-box; }
 body { margin: 0; background: #1d2129; color: #f4f1ea; font: 400 16px/1.5 'Fredoka', ui-rounded, system-ui, sans-serif; }
-h1 { text-align: center; margin: 0; padding: 32px 20px 22px; font-size: clamp(28px, 5vw, 42px); }
+h1 { text-align: center; margin: 0; padding: 32px 20px 14px; font-size: clamp(28px, 5vw, 42px); }
+.all { display: block; margin: 0 auto 26px; padding: 12px 26px; font: 600 19px/1.2 Fredoka, sans-serif; color: #1d2129; background: #f2cd37; border: 0; border-radius: 999px; cursor: pointer; }
+.all:hover { background: #ffdc4e; }
+.all small { font-size: 14px; font-weight: 500; margin-left: 6px; }
+:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 main { max-width: 1280px; margin: 0 auto; padding: 0 20px 40px; display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 .film { all: unset; cursor: pointer; display: flex; flex-direction: column; justify-content: flex-start; background: #272c36; border-radius: 14px; overflow: hidden; }
 .film:hover img, .film:focus-visible img { transform: scale(1.04); }
@@ -22,17 +26,24 @@ main { max-width: 1280px; margin: 0 auto; padding: 0 20px 40px; display: grid; g
 .film span { font-size: 18px; font-weight: 600; line-height: 1.25; }
 #modal { position: fixed; inset: 0; background: rgba(8,10,14,.88); display: none; align-items: center; justify-content: center; padding: 3vw; }
 #modal.on { display: flex; }
-#modal .box { width: min(1200px, 100%, calc((100vh - 80px) * 16 / 9)); aspect-ratio: 16 / 9; position: relative; }
+#modal .box { width: min(1200px, 100%, calc((100vh - 150px) * 16 / 9)); aspect-ratio: 16 / 9; position: relative; }
 #modal iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 12px; background: #000; }
 #modal .x { position: absolute; right: -6px; top: -44px; font: 700 30px/1 Fredoka, sans-serif; color: #fff; background: none; border: 0; cursor: pointer; }
+#bar { position: absolute; top: 100%; left: 0; right: 0; display: none; align-items: center; gap: 10px; padding-top: 10px; }
+#modal.run #bar { display: flex; }
+#bar .now { flex: 1; min-width: 0; text-align: center; font-weight: 600; line-height: 1.25; }
+#bar .now b { display: block; font-size: 12px; letter-spacing: .08em; color: #f2cd37; }
+#bar button { font: 600 16px/1 Fredoka, sans-serif; color: #fff; background: #3a4150; border: 0; border-radius: 999px; padding: 11px 16px; cursor: pointer; white-space: nowrap; }
+#bar button:disabled { opacity: .35; cursor: default; }
 footer { text-align: center; color: #8a909b; font-size: 13px; padding: 0 20px 40px; }
 footer a { color: #b7bcc6; }
 </style>
 </head>
 <body>
 <h1>Ricky's Stories</h1>
+<button class="all" id="all">▶ Play all <small></small></button>
 <main id="films"></main>
-<div id="modal" role="dialog" aria-label="Video player"><div class="box"><button class="x" aria-label="Close">✕</button></div></div>
+<div id="modal" role="dialog" aria-label="Video player"><div class="box"><button class="x" aria-label="Close">✕</button><div id="bar"><button id="prev">◀ Back</button><div class="now" aria-live="polite"></div><button id="next">Next ▶</button></div></div></div>
 <footer>Stories by Ricky, age 8 · <a href="https://github.com/gangtao/ricky-zombie-story">GitHub</a></footer>
 <script>
 const FILMS = [
@@ -72,16 +83,50 @@ const FILMS = [
   { n: 33, id: 'f1a-JkFcxEk', len: '4:15', title: 'The Server Smash' },
   { tag: 'CLAY FILM', pic: 'hydra2', id: 'HF3JuDmDpzs', len: '3:22', title: 'The Return of the Gray Infection' },
 ];
+// Play all: every film from the first to the newest, in one player. FILMS is already in that order.
+let run = -1, yt = null, api = null;
+const label = f => f.tag || 'SEASON ' + f.n;
+const loadApi = () => api ||= new Promise((ok, no) => {
+  window.onYouTubeIframeAPIReady = ok;
+  const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api';
+  s.onerror = () => { api = null; s.remove(); no(new Error('YouTube player did not load')); };
+  document.head.appendChild(s);
+});
+const show = i => {
+  run = i; const f = FILMS[i];
+  modal.querySelector('.now').innerHTML = `<b>${label(f)} · ${i + 1} OF ${FILMS.length}</b>${esc(f.title)}`;
+  document.getElementById('prev').disabled = i === 0;
+  document.getElementById('next').disabled = i === FILMS.length - 1;
+};
+const go = i => { if (i >= FILMS.length) return close(); if (i < 0) return; show(i); yt?.loadVideoById?.(FILMS[i].id); };
+const playAll = async () => {
+  close(); show(0); modal.classList.add('on', 'run');
+  try { await loadApi(); } catch (e) { if (run >= 0) modal.querySelector('.now').textContent = 'The player did not load. Check the internet and try again.'; return; }
+  if (run < 0 || yt) return; // closed, or started twice, while loading
+  const slot = box.appendChild(document.createElement('div'));
+  const me = yt = new YT.Player(slot, {
+    host: 'https://www.youtube-nocookie.com', videoId: FILMS[run].id, playerVars: { autoplay: 1, rel: 0, playsinline: 1 },
+    events: {
+      onReady: e => { if (me !== yt) return; const f = e.target.getIframe(); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; if (e.target.getVideoData?.().video_id !== FILMS[run].id) e.target.loadVideoById(FILMS[run].id); else e.target.playVideo(); },
+      onStateChange: e => { if (me === yt && e.data === YT.PlayerState.ENDED) go(run + 1); },
+      onError: () => { if (me === yt) go(run + 1); }, // a film that can't play is skipped
+    },
+  });
+};
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const root = document.getElementById('films'), modal = document.getElementById('modal'), box = modal.querySelector('.box');
-const close = () => { modal.classList.remove('on'); box.querySelector('iframe')?.remove(); };
+const close = () => { run = -1; yt = null; modal.classList.remove('on', 'run'); box.querySelector('iframe')?.remove(); };
 modal.onclick = e => { if (e.target === modal || e.target.classList.contains('x')) close(); };
 document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+document.getElementById('all').onclick = playAll;
+document.getElementById('prev').onclick = () => go(run - 1);
+document.getElementById('next').onclick = () => go(run + 1);
+{ const m = Math.round(FILMS.reduce((a, f) => { const [x, y] = f.len.split(':'); return a + x * 60 + +y; }, 0) / 60); document.querySelector('#all small').textContent = `${FILMS.length} films · ${Math.floor(m / 60)} h ${m % 60} min`; }
 for (const f of FILMS.slice().reverse()) {
   const el = document.createElement('button'); el.className = 'film';
-  el.innerHTML = `<div class="pic"><img src="site/${f.pic || 's' + f.n}.jpg" alt="" loading="lazy"><div class="len">${f.len}</div></div><div class="t"><b>${f.tag || 'SEASON ' + f.n}</b><span>${esc(f.title)}</span></div>`;
+  el.innerHTML = `<div class="pic"><img src="site/${f.pic || 's' + f.n}.jpg" alt="" loading="lazy"><div class="len">${f.len}</div></div><div class="t"><b>${label(f)}</b><span>${esc(f.title)}</span></div>`;
   el.onclick = () => {
-    box.querySelector('iframe')?.remove();
+    close();
     box.insertAdjacentHTML('beforeend', `<iframe src="https://www.youtube-nocookie.com/embed/${f.id}?autoplay=1&rel=0" title="${esc(f.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`);
     modal.classList.add('on');
   };

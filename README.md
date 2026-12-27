@@ -1,126 +1,70 @@
-# Ricky's Zombie Stories / 家宝的僵尸故事
+# Ricky's Stories / 家宝的故事会
 
-Stories told by Ricky (家宝), age 8, together with Gemini, made into brick-toy animations. Mr. Momo is Ricky's stuffed cow. Everyone else comes from his brick minifigures and parts, in a blocky world like Minecraft.
+Stories told by Ricky (家宝), age 8, together with Gemini, made into animated films. It began with one zombie story, and it grew into 33 brick-toy seasons and two clay films.
 
-家宝（8 岁）和 Gemini 一起讲的故事，做成了积木玩具风格的动画。
+家宝（8 岁）和 Gemini 一起讲的故事，做成了动画片。最早只有一个僵尸故事，现在已经有 33 季积木动画和两部黏土动画。
 
-Watch all the films: **https://gangtao.github.io/ricky-zombie-story/**
+**Watch / 观看：https://gangtao.github.io/ricky-zombie-story/** Press **Play all** to watch every film in order, from the first one to the newest. 点 **Play all** 可以从第一部连续播放到最新一部。
+
+## What the stories are about / 故事里有什么
+
+- **Zombies and the bed base / 僵尸和床上基地**: where it all began, with Spider-Man's secret zombie army and the fort on Ricky's bed.
+- **Servers, hackers and mayors / 服务器、黑客和市长**: tournaments, ban hammers, server tours, and Ricky becoming mayor.
+- **Iron Man and the Hulkbuster / 钢铁侠和反浩克装甲**: the villain who always comes back with bigger armor.
+- **Ricky's plush friends / 毛绒玩具朋友**: Mr. Moo Moo the cow, Mr. Toast the dragon, Snaky the snake, Chill Bro the cat and Mr. Wolfy the wolf.
+- **Adventures / 冒险**: space, a dream world, portals, a parkour race, a submarine and a trip around the world.
+- **Clay and sand / 黏土和沙土**: the Hydra and the gray infection, in a soft clay desert instead of bricks.
+
+## The films / 全部影片
+
+In the order they were made. The title opens the film on YouTube, and the folder has its story and source.
+
+| Season | Film | Length | What happens | Folder |
+|---|---|---|---|---|
+| 1 | [The Secret Zombie Operation](https://youtu.be/LwiBWj5mQBE)<br>蜘蛛侠的秘密僵尸行动 | 2:30 | A secret zombie army, a zombie horse, an orange antidote, a flying submarine and a ravager showdown | [season1/](season1/) |
+| 2 | [Battle for the Bed Base](https://youtu.be/TVYYDGiaY4g)<br>床上基地保卫战 | 1:50 | Zombies attack the base on Ricky's bed, a giant raptor, a pet cow rescue and a permanent ban | [season2/](season2/) |
+| 3 | [The Three Owners and the Hacker Patrol](https://youtu.be/uXD6U1fht9s)<br>三位服主和黑客巡逻队 | 2:01 | A contest to become admin, a second and a third owner, and a friend who turns out to be a hacker | [season3/](season3/) |
+| 4 | [The Server Showdown](https://youtu.be/wI0LloFxyo0)<br>服务器大决战 | 1:48 | Ricky and Mr. Momo against seven rival owners, a rival fortress across the quilt and the soul shovel | [season4/](season4/) |
+| 5 | [The Dream World](https://youtu.be/qnHIfG3Qvn8)<br>梦境世界 | 1:47 | Iron Man, the Stalker Mech and Spider-Man in a dream bubble above Ricky's bed | [season5/](season5/) |
+| 6 | [Don't Splash!](https://youtu.be/mwSr9PfPfBI)<br>别溅水！ | 2:04 | Parkour pillars on the quilt, a splash pool on the base | [season6/](season6/) |
+| 7 | [The Cosmic Drift](https://youtu.be/-QOjqA4thWs)<br>宇宙漂流 | 2:50 | Space, the void, the pool, Rivals, the Backrooms, a blocky world | [season7/](season7/) |
+| 8 | [The Hero and the Impostor](https://youtu.be/-SsBvGmGPv0)<br>英雄与内鬼 | 2:30 | A spaceship deck on the base, meeting table, votes and clues | [season8/](season8/) |
+| 9 | [The Epic Gaming Day](https://youtu.be/ZM0Ad63uKEA)<br>超级游戏日 | 2:17 | A fishing pond, Bed Wars islands, a fighting ring, a splash course, bedtime | [season9/](season9/) |
+| 10 | [The Nether Invasion](https://youtu.be/G_6OODcp0_w)<br>下界大入侵 | 2:17 | A crowded town, a planning table, the Nether island, a fireball launcher, the fortress gate | [season10/](season10/) |
+| 11 | [Iron Man's Revenge](https://youtu.be/D8TkIFDb-8Q)<br>钢铁侠的复仇 | 2:46 | The Nether fortress, a robot minion, the Hulkbuster army, a super beam, the dark armor | [season11/](season11/) |
+| 12 | [The Portal Adventure](https://youtu.be/nLUQsE5cReo)<br>传送门大冒险 | 2:16 | A portal, a tunnel of blocks, robot guards, pets, a race track, back home | [season12/](season12/) |
+| 13 | [The Great Vent Escape](https://youtu.be/EGRJomSEHY4)<br>通风管大逃亡 | 2:07 | A cage at night, the robot factory, the air vent, guards, a melt ray, a portal home | [season13/](season13/) |
+| 14 | [The Mayor's Tournament](https://youtu.be/RFRxMHAyfMM)<br>市长锦标赛 | 2:38 | The mayor's giant boxes, a ring, server battles, Ricky becomes mayor | [season14/](season14/) |
+| 15 | [The Great Cage Escape](https://youtu.be/2H7WZgEjE_s)<br>笼子大逃亡 | 1:54 | A kidnapping at night, a cage, the air vent, a mirror hammer, robots, back to the fortress | [season15/](season15/) |
+| 16 | [The Server Challenge](https://youtu.be/DhDaXehxV6c)<br>服务器挑战赛 | 2:44 | Ricky's own contest, a hacker in disguise, a four-team final, the Three Mayor Tower | [season16/](season16/) |
+| 17 | [Iron Man's Invasion and the Big Party](https://youtu.be/b2tFLd4hq2s)<br>钢铁侠入侵与大派对 | 3:04 | All servers against the invasion, a party with games, heroes turned bad, a bigger server | [season17/](season17/) |
+| 18 | [The Pet Party](https://youtu.be/UqfMYp2LwUk)<br>宠物派对 | 3:03 | A pet contest, a very bad pet, Mr. Toast's fire, pet games, the super combo, bedtime | [season18/](season18/) |
+| 19 | [The Galaxy Hulkbuster](https://youtu.be/_JXQaRc3Y9U)<br>银河反浩克装甲 | 2:26 | Snaky's charge, a galaxy mutation, the pet hospital, giant Chill Bro, a hundred mega hammers | [season19/](season19/) |
+| 20 | [Dark Fusion](https://youtu.be/HT00KT6mEC8)<br>黑暗融合，三市长救银河 | 2:12 | Two Hulkbusters, a beam clash, dark fusion, a crack in the sky, the giant mayor hammer | [season20/](season20/) |
+| 21 | [The Great Server Tour](https://youtu.be/tS8av5wGJqc)<br>服务器大巡游，最善良的市长 | 2:08 | The miner, pet, cool and normal servers, a banned villain, a giant campfire, the kindest mayor | [season21/](season21/) |
+| 22 | [The Double Ban Hammer](https://youtu.be/EykD2hRLICY)<br>双锤封禁，市长的生日 | 2:00 | A tiny server, hackers and robots, Captain America, two hammers at once, a birthday party | [season22/](season22/) |
+| 23 | [The Perfect Ten](https://youtu.be/4cgTWUvIMYk)<br>完美十分，寻找新的服务器世界 | 3:37 | Seven server worlds get scored out of ten, a tub party, a giant tower and a teleportation machine | [season23/](season23/) |
+| 24 | [The King Phantom](https://youtu.be/qV4ho0qQifo)<br>幻翼王与巨型融合大战 | 3:26 | The void Obby, a battle in the sky with the King Phantom, a fused giant Hulkbuster and an enormous birthday party | [season24/](season24/) |
+| 25 | [The Supreme CDO](https://youtu.be/YXl-ZzxxFas)<br>至尊 CDO，服务器故障与四位传奇 | 4:04 | Two worlds glitch together, four sports legends, the CDO's tower and a triple hammer strike on the Hulkbuster | [season25/](season25/) |
+| 26 | [The Unmatched Champion](https://youtu.be/1jyOQnhgljY)<br>无敌冠军，泰坦大战与光环之剑 | 3:27 | The Nether invasion, a speed run, the melted Hulkbuster, the Aura Sword against four titans, and Ricky becomes the champion | [season26/](season26/) |
+| 27 | [The Hulkbuster Showdown](https://youtu.be/_v86Ju7l8QA)<br>反浩克对决，中间核心的秘密 | 4:08 | The unstable core, homing beams, a dancing Hulkbuster, a victory spa, and a news broadcast to every server | [season27/](season27/) |
+| 28 | [The Hulkbuster Comes Back](https://youtu.be/ZvVoT-sJEUo)<br>反浩克回来了，还是很稳 | 3:24 | Armor that stays stable at 100%, a run on air, Spider-Man's web, two victory parties, a trappy mineshaft and the knife tower | [season28/](season28/) |
+| 29 | [Doom's Island](https://youtu.be/GbM6ZQGdf-M)<br>末日岛，寻找 Mr. Moo Moo | 3:27 | A glass spaceship submarine, endless minions, deadly water under the ocean, and one last wave against the Doom's King | [season29/](season29/) |
+| 30 | [The Country Sucker Hulkbuster](https://youtu.be/1pCOu9Ddngw)<br>会吸走国家力量的反浩克 | 3:54 | A trip to China, Hawaii and Canada, a friendly world challenge, a Hulkbuster that sucks up power, four hammers, six confetti cannons and two birthdays | [season30/](season30/) |
+| Clay | [The Hydra & the Gray Infection](https://youtu.be/GKUzsfAY0MI)<br>九头蛇大战灰色感染体 | 3:05 | A pink and white sand hydra that turns into a ball, a castle, a giant dinosaur and a sand knight, against an immortal gray blob | [hydra/](hydra/) |
+| 31 | [Ricky vs. Dad, and Iron Man's Lab](https://youtu.be/BtLhlgxoNp0)<br>和爸爸对战，掉进钢铁侠的实验室 | 4:05 | A friendly battle with Dad, a homing beam, heavier and heavier armor, a portal to Iron Man's lab, and a giant Hulkbuster made of every hero | [season31/](season31/) |
+| 32 | [The Snaky Mech](https://youtu.be/s3nzZfQoFhw)<br>Snaky 机甲对战反浩克 | 4:30 | A workshop full of Hulkbuster pieces, a robot horse, a spider snake, a giant snake mech that gets hacked, and the biggest party yet | [season32/](season32/) |
+| 33 | [The Server Smash](https://youtu.be/f1a-JkFcxEk)<br>服务器碎成五座岛，史上最重的装甲 | 4:15 | One giant smash breaks the server into islands, water slides, a mine with ten redstone, a 20-billion-pound armor, and the biggest party | [season33/](season33/) |
+| Clay | [The Return of the Gray Infection](https://youtu.be/HF3JuDmDpzs)<br>灰色感染体回来了，这次是队友 | 3:22 | The gray blob is a friend now, a smaller but stronger white one arrives, giant Ricky stretches it out, the Hydra is down to one head, then everybody goes to Hawaii | [hydra2/](hydra2/) |
 
 ## What's in the repo / 目录
 
-```
-season1/                  The Secret Zombie Operation（蜘蛛侠的秘密僵尸行动）
-  story.md                the story: six chapters, English + 中文
-  film/                   animation source, 2:30 (set on Ricky's desk)
-  comic/                  printable comic book: color + grayscale PDFs, and build.mjs
-season2/                  Battle for the Bed Base（床上基地保卫战）
-  story.md                the story: three chapters + epilogue, English + 中文
-  film/                   animation source, 1:50 (set on Ricky's bed)
-season3/                  The Three Owners and the Hacker Patrol（三位服主和黑客巡逻队）
-  story.md                the story: six chapters, English + 中文
-  film/                   animation source, 2:01 (same bed base)
-season4/                  The Server Showdown: Ricky & Mr. Momo（服务器大决战）
-  story.md                the story: four chapters, English + 中文
-  film/                   animation source, 1:48 (same bed, a rival fortress across the quilt)
-  comic/                  printable comic book: color + grayscale PDFs, and build.mjs
-season5/                  The Dream World: Iron Man, the Stalker Mech & Spider-Man（梦境世界）
-  story.md                the story: four chapters, English + 中文 (to be continued)
-  film/                   animation source, 1:47 (same bed, with a green chair, a starry rug and a dream bubble)
-season6/                  Don't Splash! The Parkour Race & the Hacker Ban（别溅水！）
-  story.md                the story: five chapters, English + 中文
-  film/                   animation source, 2:04 (parkour pillars on the quilt, a splash pool on the base)
-season7/                  The Cosmic Drift: The Great Hacker Hunt（宇宙漂流）
-  story.md                the story: five chapters, English + 中文 (to be continued)
-  film/                   animation source, 2:50 (space, the void, the pool, Rivals, the Backrooms, a blocky world)
-season8/                  The Hero and the Impostor: A Spaceship Mystery（英雄与内鬼）
-  story.md                the story: four chapters, English + 中文
-  film/                   animation source, 2:30 (a spaceship deck on the base, meeting table, votes and clues)
-season9/                  The Epic Gaming Day: Mr. Toast, Snaky & Mr. Moo Moo（超级游戏日）
-  story.md                the story: five chapters, English + 中文
-  film/                   animation source, 2:17 (a fishing pond, Bed Wars islands, a fighting ring, a splash course, bedtime)
-season10/                 The Nether Invasion: Three Days to Invade（下界大入侵）
-  story.md                the story: four chapters, English + 中文
-  film/                   animation source, 2:17 (a crowded town, a planning table, the Nether island, a fireball launcher, the fortress gate)
-season11/                 Iron Man's Revenge: The Hulkbuster Battle（钢铁侠的复仇）
-  story.md                the story: four chapters, English + 中文
-  film/                   animation source, 2:46 (the Nether fortress, a robot minion, the Hulkbuster army, a super beam, the dark armor)
-season12/                 The Portal Adventure: Speed Run for Pets（传送门大冒险）
-  story.md                the story: four chapters and an ending, English + 中文
-  film/                   animation source, 2:16 (a portal, a tunnel of blocks, robot guards, pets, a race track, back home)
-season13/                 The Great Vent Escape: Locked in a Cage（通风管大逃亡）
-  story.md                the story: four chapters, English + 中文
-  film/                   animation source, 2:07 (a cage at night, the robot factory, the air vent, guards, a melt ray, a portal home)
-season14/                 The Mayor's Tournament: Who Will Win the Mayor's Power?（市长锦标赛）
-  story.md                the story: four chapters, English
-  film/                   animation source, 2:38 (the mayor's giant boxes, a ring, server battles, Ricky becomes mayor)
-season15/                 The Great Cage Escape: Kidnapped by Batman and Iron Man（笼子大逃亡）
-  story.md                the story: four chapters, English
-  film/                   animation source, 1:54 (a kidnapping at night, a cage, the air vent, a mirror hammer, robots, back to the fortress)
-season16/                 The Server Challenge: And the Three Mayor Tower（服务器挑战赛）
-  story.md                the story: four chapters, English
-  film/                   animation source, 2:44 (Ricky's own contest, a hacker in disguise, a four-team final, the Three Mayor Tower)
-season17/                 Iron Man's Invasion: And the Big Party（钢铁侠入侵与大派对）
-  story.md                the story: four chapters, English
-  film/                   animation source, 3:04 (all servers against the invasion, a party with games, heroes turned bad, a bigger server)
-season18/                 The Pet Party: Who Is the Strongest Pet?（宠物派对）
-  story.md                the story: four chapters, English
-  film/                   animation source, 3:03 (a pet contest, a very bad pet, Mr. Toast's fire, pet games, the super combo, bedtime)
-season19/                 The Galaxy Hulkbuster: A Hundred Mega Hammers（银河反浩克装甲）
-  story.md                the story: four chapters, English
-  film/                   animation source, 2:26 (Snaky's charge, a galaxy mutation, the pet hospital, giant Chill Bro, a hundred mega hammers)
-season20/                 Dark Fusion: The Three Mayors Save the Galaxy（黑暗融合，三市长救银河）
-  story.md                the story: four chapters, English
-  film/                   animation source, 2:12 (two Hulkbusters, a beam clash, dark fusion, a crack in the sky, the giant mayor hammer)
-season21/                 The Great Server Tour: The Kindest Mayor（服务器大巡游，最善良的市长）
-  story.md                the story: five chapters, English
-  film/                   animation source, 2:08 (the miner, pet, cool and normal servers, a banned villain, a giant campfire, the kindest mayor)
-season22/                 The Double Ban Hammer: The Mayor's Birthday（双锤封禁，市长的生日）
-  story.md                the story: four chapters, English
-  film/                   animation source, 2:00 (a tiny server, hackers and robots, Captain America, two hammers at once, a birthday party)
-season23/                 The Perfect Ten: The Search for New Server Worlds（完美十分，寻找新的服务器世界）
-  story.md                the story as Ricky told it, and the choices made for the film
-  film/                   3:37; seven server worlds get scored out of ten, a tub party, a giant tower and a teleportation machine
-season24/                 The King Phantom: And the Giant Fusion Battle（幻翼王与巨型融合大战）
-  story.md                the story as Ricky told it, and the choices made for the film
-  film/                   3:26; the void Obby, a battle in the sky with the King Phantom, a fused giant Hulkbuster and an enormous birthday party
-season25/                 The Supreme CDO: The Glitch and the Four Legends（至尊 CDO，服务器故障与四位传奇）
-  story.md                the story as Ricky told it, and the choices made for the film
-  film/                   4:04; two worlds glitch together, four sports legends, the CDO's tower and a triple hammer strike on the Hulkbuster
-season26/                 The Unmatched Champion: The Complete Saga（无敌冠军，泰坦大战与光环之剑）
-  story.md                the story as Ricky told it, and the choices made for the film
-  film/                   3:27; the Nether invasion, a speed run, the melted Hulkbuster, the Aura Sword against four titans, and Ricky becomes the champion
-season27/                 The Hulkbuster Showdown: The Secret of the Middle Core（反浩克对决，中间核心的秘密）
-  story.md                the story as Ricky told it, and the choices made for the film
-  film/                   4:08; the unstable core, homing beams, a dancing Hulkbuster, a victory spa, and a news broadcast to every server
-season28/                 The Hulkbuster Comes Back: And Still Stable!（反浩克回来了，还是很稳）
-  story.md                the story as Ricky told it, and the choices made for the film
-  film/                   3:24; armor that stays stable at 100%, a run on air, Spider-Man's web, two victory parties, a trappy mineshaft and the knife tower
-season29/                 Doom's Island: The Search for Mr. Moo Moo（末日岛，寻找 Mr. Moo Moo）
-  story.md                the story as Ricky told it, and the choices made for the film
-  film/                   3:27; a glass spaceship submarine, endless minions, deadly water under the ocean, and one last wave against the Doom's King
-season30/                 The Country Sucker Hulkbuster: Ricky Takes On the World（会吸走国家力量的反浩克）
-  story.md                the story as Ricky told it, and the choices made for the film
-  film/                   3:54; a trip to China, Hawaii and Canada, a friendly world challenge, a Hulkbuster that sucks up power, four hammers, six confetti cannons and two birthdays
-season31/                 Ricky vs. Dad, and Iron Man's Lab: The Homing Beam and the Portal（和爸爸对战，掉进钢铁侠的实验室）
-  story.md                the story as Ricky told it, and the choices made for the film
-  film/                   4:05; a friendly battle with Dad, a homing beam, heavier and heavier armor, a portal to Iron Man's lab, and a giant Hulkbuster made of every hero
-season32/                 The Snaky Mech: Error! Error! Stable Again!（Snaky 机甲对战反浩克）
-  story.md                the story as Ricky told it, and the choices made for the film
-  film/                   4:30; a workshop full of Hulkbuster pieces, a robot horse, a spider snake, a giant snake mech that gets hacked, and the biggest party yet
-season33/                 The Server Smash: The Heaviest Armor Ever（服务器碎成五座岛，史上最重的装甲）
-  story.md                the story as Ricky told it, and the choices made for the film
-  film/                   4:15; one giant smash breaks the server into islands, water slides, a mine with ten redstone, a 20-billion-pound armor, and the biggest party
-hydra/                    The Hydra & the Gray Infection: The Final Battle（九头蛇大战灰色感染体，黏土和沙土风格）
-  story.md                the narration, and the choices made for the film
-  subtitles.en.srt        English subtitles
-  film/                   3:05; a pink and white sand hydra that turns into a ball, a castle, a giant dinosaur and a sand knight, against an immortal gray blob
-hydra2/                   The Return of the Gray Infection: Level Two!（黏土片第二部：灰色感染体回来了，这次是队友）
-  story.md                the narration
-  subtitles.en.srt        English subtitles
-  film/                   3:22; the gray blob is a friend now, a smaller but stronger white one arrives, giant Ricky stretches it out, the Hydra is down to one head, then everybody goes to Hawaii
-index.html, site/         the GitHub Pages film page (posters, font)
-LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
-```
+- `seasonN/story.md`: the story. Seasons 1 to 13 are in English and Chinese, later ones in English.
+- `seasonN/film/`: the source of the film.
+- `season1/comic/`, `season4/comic/`: printable comic books, as color and grayscale PDFs, with `build.mjs`.
+- `hydra/`, `hydra2/`: the two clay films, with the same layout and English subtitles.
+- `index.html`, `site/`: the film page (posters, font).
+- `LICENSE-lemo-opuscar.txt`: MIT license for the brick and render code the films reuse.
 
 Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar). It holds:
 
@@ -136,7 +80,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 
 `hydra/film/` and `hydra2/film/` are clay films and have no bricks. `clay.js` models soft shapes that melt together and are re-meshed for every frame, `cast.js` has the characters and `cues.mjs` writes `events.json`. Render it with `--fps 12` (stop-motion) and mux it at 24.
 
-The finished videos (about 80–95 MB each) aren't kept here. They're on the Mac in `~/Downloads/ricky-film/`.
+The finished videos are too big to keep here. Watch them on the film page.
 
 ## Building a film / 怎么生成
 
