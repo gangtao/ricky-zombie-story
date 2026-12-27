@@ -114,6 +114,10 @@ hydra/                    The Hydra & the Gray Infection: The Final Battle（九
   story.md                the narration, and the choices made for the film
   subtitles.en.srt        English subtitles
   film/                   3:05; a pink and white sand hydra that turns into a ball, a castle, a giant dinosaur and a sand knight, against an immortal gray blob
+hydra2/                   The Return of the Gray Infection: Level Two!（黏土片第二部：灰色感染体回来了，这次是队友）
+  story.md                the narration
+  subtitles.en.srt        English subtitles
+  film/                   3:22; the gray blob is a friend now, a smaller but stronger white one arrives, giant Ricky stretches it out, the Hydra is down to one head, then everybody goes to Hawaii
 index.html, site/         the GitHub Pages film page (posters, font)
 LICENSE-lemo-opuscar.txt  MIT license for the brick/render code the films reuse
 ```
@@ -130,7 +134,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
 
-`hydra/film/` is a clay film and has no bricks. `clay.js` models soft shapes that melt together and are re-meshed for every frame, `cast.js` has the characters and `cues.mjs` writes `events.json`. Render it with `--fps 12` (stop-motion) and mux it at 24.
+`hydra/film/` and `hydra2/film/` are clay films and have no bricks. `clay.js` models soft shapes that melt together and are re-meshed for every frame, `cast.js` has the characters and `cues.mjs` writes `events.json`. Render it with `--fps 12` (stop-motion) and mux it at 24.
 
 The finished videos (about 80–95 MB each) aren't kept here. They're on the Mac in `~/Downloads/ricky-film/`.
 
