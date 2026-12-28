@@ -1,8 +1,8 @@
 # Ricky's Stories / 家宝的故事会
 
-Stories told by Ricky (家宝), age 8, together with Gemini, made into animated films. It began with one zombie story, and it grew into 34 brick-toy seasons and two clay films.
+Stories told by Ricky (家宝), age 8, together with Gemini, made into animated films. It began with one zombie story, and it grew into 34 brick-toy seasons and three clay films.
 
-家宝（8 岁）和 Gemini 一起讲的故事，做成了动画片。最早只有一个僵尸故事，现在已经有 34 季积木动画和两部黏土动画。
+家宝（8 岁）和 Gemini 一起讲的故事，做成了动画片。最早只有一个僵尸故事，现在已经有 34 季积木动画和三部黏土动画。
 
 **Watch / 观看：https://gangtao.github.io/ricky-zombie-story/** Press **Play all** to watch every film in order, from the first one to the newest. 点 **Play all** 可以从第一部连续播放到最新一部。
 
@@ -13,7 +13,7 @@ Stories told by Ricky (家宝), age 8, together with Gemini, made into animated 
 - **Iron Man and the Hulkbuster / 钢铁侠和反浩克装甲**: the villain who always comes back with bigger armor.
 - **Ricky's plush friends / 毛绒玩具朋友**: Mr. Moo Moo the cow, Mr. Toast the dragon, Snaky the snake, Chill Bro the cat, Mr. Wolfy the wolf and Wicky the panda.
 - **Adventures / 冒险**: space, a dream world, portals, a parkour race, a submarine and a trip around the world.
-- **Clay and sand / 黏土和沙土**: the Hydra and the gray infection, in a soft clay desert instead of bricks.
+- **Clay and sand / 黏土和沙土**: the Hydra, the gray infection and an island full of dinosaurs, in soft clay instead of bricks.
 
 ## The films / 全部影片
 
@@ -63,7 +63,7 @@ In the order they were made. The title opens the film on YouTube, and the folder
 - `seasonN/story.md`: the story. Seasons 1 to 13 are in English and Chinese, later ones in English.
 - `seasonN/film/`: the source of the film.
 - `season1/comic/`, `season4/comic/`: printable comic books, as color and grayscale PDFs, with `build.mjs`.
-- `hydra/`, `hydra2/`: the two clay films, with the same layout and English subtitles.
+- `hydra/`, `hydra2/`, `hydra3/`: the three clay films, with the same layout and English subtitles.
 - `index.html`, `site/`: the film page (posters, font).
 - `LICENSE-lemo-opuscar.txt`: MIT license for the brick and render code the films reuse.
 
@@ -79,7 +79,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
 
-`hydra/film/` and `hydra2/film/` are clay films and have no bricks. `clay.js` models soft shapes that melt together and are re-meshed for every frame, `cast.js` has the characters and `cues.mjs` writes `events.json`. Render it with `--fps 12` (stop-motion) and mux it at 24.
+`hydra/film/`, `hydra2/film/` and `hydra3/film/` are clay films and have no bricks. `clay.js` models soft shapes that melt together and are re-meshed for every frame, `cast.js` has the characters and `cues.mjs` writes `events.json`. Render it with `--fps 12` (stop-motion) and mux it at 24.
 
 The finished videos are too big to keep here. Watch them on the film page.
 
