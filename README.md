@@ -57,6 +57,7 @@ In the order they were made. The title opens the film on YouTube, and the folder
 | 33 | [The Server Smash](https://youtu.be/f1a-JkFcxEk)<br>服务器碎成五座岛，史上最重的装甲 | 4:15 | One giant smash breaks the server into islands, water slides, a mine with ten redstone, a 20-billion-pound armor, and the biggest party | [season33/](season33/) |
 | Clay | [The Return of the Gray Infection](https://youtu.be/HF3JuDmDpzs)<br>灰色感染体回来了，这次是队友 | 3:22 | The gray blob is a friend now, a smaller but stronger white one arrives, giant Ricky stretches it out, the Hydra is down to one head, then everybody goes to Hawaii | [hydra2/](hydra2/) |
 | 34 | [The Time Machine](https://youtu.be/FJRkQtiDAJo)<br>时光机，回到从前找秘密 | 4:50 | Everyone builds a time machine and goes back for the secrets they missed: a zombie lab under the bed base, a core that does nothing, a giant fish, a fake mustache and the real mayor server | [season34/](season34/) |
+| Clay | [Jurassic Park Island](https://youtu.be/_8irwGld2Rc)<br>侏罗纪公园岛 | 3:22 | The team of five sails from Hawaii to a dinosaur island, tricks a T-Rex and a giant sea dinosaur into fighting each other, and Ricky ends up running the park | [hydra3/](hydra3/) |
 
 ## What's in the repo / 目录
 
