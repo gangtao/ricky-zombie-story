@@ -1,8 +1,8 @@
 # Ricky's Stories / 家宝的故事会
 
-Stories told by Ricky (家宝), age 8, together with Gemini, made into animated films. It began with one zombie story, and it grew into 38 brick-toy seasons and three clay films.
+Stories told by Ricky (家宝), age 8, together with Gemini, made into animated films. It began with one zombie story, and it grew into 38 brick-toy seasons, a new series starring Steve, and three clay films.
 
-家宝（8 岁）和 Gemini 一起讲的故事，做成了动画片。最早只有一个僵尸故事，现在已经有 38 季积木动画和三部黏土动画。
+家宝（8 岁）和 Gemini 一起讲的故事，做成了动画片。最早只有一个僵尸故事，现在已经有 38 季积木动画、一个史蒂夫当主角的新系列和三部黏土动画。
 
 **Watch / 观看：https://gangtao.github.io/ricky-zombie-story/** Press **Play all** to watch every film in order, from the first one to the newest. 点 **Play all** 可以从第一部连续播放到最新一部。
 
@@ -62,12 +62,14 @@ In the order they were made. The title opens the film on YouTube, and the folder
 | 36 | [The Christmas Hulkbuster](https://youtu.be/DcVn5eFOEw8)<br>圣诞反浩克，最棒的光轨 | 5:01 | The day after Christmas, the Avengers and the DC team build a double-powered Christmas Hulkbuster, and every hero, every pet, the Grinch and Anti-Venom fight it on a server that sits on a bed | [season36/](season36/) |
 | 37 | [Who Destroyed the City?](https://youtu.be/xDMpiTKCb5U)<br>是谁毁了城市？ | 4:44 | Ricky battles John, the science guy, in the wild, then rebuilds the ruined city faster than anybody and finds out who did it, with a big table, five suspects and a lie detector | [season37/](season37/) |
 | 38 | [The Volcano and the Heat King](https://youtu.be/fsVN-mtAZ6E)<br>火山与熔岩国王 | 4:47 | Ricky and John find the lava people inside a famous volcano, and John's ten-minute wall and Ricky's season one sword save them from the Water King; then all the food in John's city is gone | [season38/](season38/) |
+| Steve 1 | [Steve on Steve Stories](https://youtu.be/Mrnacmy_wAE)<br>史蒂夫的故事，环游世界 | 4:37 | Steve gets a season of his own: he trades dirt for diamonds, travels from Maui to Paris, Dubai, New York, London and Egypt, makes ten new friends, and joins the sea guardians against the Lava people | [steve1/](steve1/) |
 
 ## What's in the repo / 目录
 
 - `seasonN/story.md`: the story. Seasons 1 to 13 are in English and Chinese, later ones in English.
 - `seasonN/film/`: the source of the film.
 - `season1/comic/`, `season4/comic/`: printable comic books, as color and grayscale PDFs, with `build.mjs`.
+- `steve1/`: season 1 of Steve's own series, with the same layout as the seasons.
 - `hydra/`, `hydra2/`, `hydra3/`: the three clay films, with the same layout and English subtitles.
 - `index.html`, `site/`: the film page (posters, font).
 - `LICENSE-lemo-opuscar.txt`: MIT license for the brick and render code the films reuse.
@@ -79,7 +81,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js` … `figs38.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js` … `figs39.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
