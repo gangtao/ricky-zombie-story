@@ -64,13 +64,14 @@ In the order they were made. The title opens the film on YouTube, and the folder
 | 38 | [The Volcano and the Heat King](https://youtu.be/fsVN-mtAZ6E)<br>火山与熔岩国王 | 4:47 | Ricky and John find the lava people inside a famous volcano, and John's ten-minute wall and Ricky's season one sword save them from the Water King; then all the food in John's city is gone | [season38/](season38/) |
 | Steve 1 | [Steve on Steve Stories](https://youtu.be/Mrnacmy_wAE)<br>史蒂夫的故事，环游世界 | 4:37 | Steve gets a season of his own: he trades dirt for diamonds, travels from Maui to Paris, Dubai, New York, London and Egypt, makes ten new friends, and joins the sea guardians against the Lava people | [steve1/](steve1/) |
 | 39 | [Four New Friends](https://youtu.be/ahVXPqROFB4)<br>四个新朋友 | 4:58 | Steve is back to find out who is the strongest; Ricky's team helps the rock people at the ancient ruins, the lie detector finds out who ate all the food, and a panda in the safari becomes the fourth new friend | [season39/](season39/) |
+| Steve 2 | [The Missing Pets](https://youtu.be/XvUHFAFntHw)<br>失踪的宠物 | 4:53 | Somebody took all of the pets; Steve follows the trail to a huge base with 100% security, a billion guards and a lava parkour, and the team meets the kidnapper | [steve2/](steve2/) |
 
 ## What's in the repo / 目录
 
 - `seasonN/story.md`: the story. Seasons 1 to 13 are in English and Chinese, later ones in English.
 - `seasonN/film/`: the source of the film.
 - `season1/comic/`, `season4/comic/`: printable comic books, as color and grayscale PDFs, with `build.mjs`.
-- `steve1/`: season 1 of Steve's own series, with the same layout as the seasons.
+- `steve1/`, `steve2/`: seasons 1 and 2 of Steve's own series, with the same layout as the seasons.
 - `hydra/`, `hydra2/`, `hydra3/`: the three clay films, with the same layout and English subtitles.
 - `index.html`, `site/`: the film page (posters, font).
 - `LICENSE-lemo-opuscar.txt`: MIT license for the brick and render code the films reuse.
@@ -82,7 +83,7 @@ Each `film/` folder is one film for [lemo-opuscar](https://github.com/lemomo-ai/
 | `story.js` | Timeline: narration lines and their times, chapters, shots |
 | `main.js` | Characters' movements, cameras, subtitles and title cards |
 | `set.js` | The set (desk or bed) and the brick base or town |
-| `figs.js` … `figs40.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
+| `figs.js` … `figs41.js`, `props.js`, `bricks.js` | Brick figures, animals, props and brick geometry |
 | `lines.json`, `voices/` | Narration text and the recorded voice clips (Kokoro TTS) |
 | `music.py`, `mix.py`, `events.json` | Original music, sound effects and the final audio mix |
 | `index.html` | The page that renders the film |
